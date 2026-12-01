@@ -1,0 +1,977 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta
+			name="description"
+			content="Discover the vision behind GeneX CellX Summit 2027, connecting academic discovery with commercial application."
+		/>
+		<title>About Us | GeneX CellX Summit 2027</title>
+
+		<link
+			href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+			rel="stylesheet"
+		/>
+		<link
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+			rel="stylesheet"
+		/>
+
+		<link rel="stylesheet" href="./assets/css/style.css" />
+
+		<style>
+			:root {
+				--gx-navy: #071c38;
+				--gx-blue: #0878e8;
+				--gx-cyan: #36d3f4;
+				--gx-light: #f2f8ff;
+				--gx-text: #40536b;
+			}
+
+			* {
+				box-sizing: border-box;
+			}
+
+			html {
+				scroll-behavior: smooth;
+				scroll-padding-top: 85px;
+			}
+
+			body {
+				margin: 0;
+				font-family: Inter, 'Segoe UI', Arial, sans-serif;
+				color: var(--gx-text);
+				line-height: 1.75;
+				background: #fff;
+			}
+
+			/* Navigation */
+			.gx-navbar {
+				background: #fff;
+				padding: 14px 0;
+				box-shadow: 0 4px 24px rgba(7, 28, 56, 0.07);
+			}
+
+			.gx-brand {
+				display: flex;
+				/* width: 50px; */
+				align-items: center;
+				gap: 11px;
+				color: var(--gx-navy);
+				font-size: 1.5rem;
+				font-weight: 800;
+				line-height: 1.1;
+				text-decoration: none;
+			}
+
+			.gx-brand-icon {
+				width: 43px;
+				height: 43px;
+				display: grid;
+				place-items: center;
+				color: #fff;
+				border-radius: 13px;
+				background: linear-gradient(135deg, var(--gx-blue), var(--gx-cyan));
+			}
+
+			.gx-brand small {
+				display: block;
+				margin-top: 4px;
+				font-size: 0.65rem;
+				letter-spacing: 0.7px;
+				font-weight: 700;
+			}
+
+			.gx-navbar .nav-link {
+				color: #233f5d;
+				font-size: 0.91rem;
+				font-weight: 650;
+				padding: 10px 12px !important;
+			}
+
+			.gx-navbar .nav-link:hover,
+			.gx-navbar .nav-link.active {
+				color: var(--gx-blue);
+			}
+
+			.gx-btn {
+				display: inline-flex;
+				align-items: center;
+				justify-content: center;
+				gap: 10px;
+				padding: 12px 23px;
+				border: 1px solid var(--gx-blue);
+				border-radius: 50px;
+				background: var(--gx-blue);
+				color: #fff;
+				font-size: 0.92rem;
+				font-weight: 700;
+				text-decoration: none;
+				transition: 0.25s ease;
+			}
+
+			.gx-btn:hover {
+				background: #0562c1;
+				border-color: #0562c1;
+				color: #fff;
+				transform: translateY(-2px);
+			}
+
+			/* About hero */
+			.about-hero {
+				position: relative;
+				isolation: isolate;
+				overflow: hidden;
+				padding: 110px 0 100px;
+				color: #fff;
+				background:
+					radial-gradient(circle at 85% 30%, rgba(17, 143, 220, 0.25), transparent 32%),
+					linear-gradient(120deg, #04152e 0%, #082c54 60%, #07518a 100%);
+			}
+
+			.about-hero::before {
+				content: '';
+				position: absolute;
+				z-index: -1;
+				width: 480px;
+				height: 480px;
+				right: -120px;
+				top: -160px;
+				border: 1px solid rgba(54, 211, 244, 0.18);
+				border-radius: 50%;
+				box-shadow:
+					0 0 0 45px rgba(54, 211, 244, 0.035),
+					0 0 0 95px rgba(54, 211, 244, 0.025);
+			}
+
+			.about-hero::after {
+				content: '';
+				position: absolute;
+				z-index: -1;
+				width: 300px;
+				height: 300px;
+				left: -170px;
+				bottom: -200px;
+				border-radius: 50%;
+				background: rgba(8, 120, 232, 0.2);
+				filter: blur(25px);
+			}
+
+			.gx-eyebrow {
+				display: inline-flex;
+				align-items: center;
+				gap: 10px;
+				color: var(--gx-cyan);
+				font-size: 0.78rem;
+				font-weight: 800;
+				letter-spacing: 2.4px;
+				text-transform: uppercase;
+			}
+
+			.gx-eyebrow::before {
+				content: '';
+				width: 28px;
+				height: 2px;
+				background: currentColor;
+			}
+
+			.about-hero h1 {
+				max-width: 850px;
+				margin: 22px 0;
+				font-size: clamp(2.5rem, 5vw, 4.5rem);
+				font-weight: 850;
+				letter-spacing: -2px;
+				line-height: 1.12;
+			}
+
+			.about-hero h1 span {
+				color: var(--gx-cyan);
+			}
+
+			.about-hero .hero-description {
+				max-width: 720px;
+				color: #d5e6f7;
+				font-size: 1.12rem;
+			}
+
+			.hero-meta {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 15px 30px;
+				margin-top: 32px;
+			}
+
+			.hero-meta-item {
+				display: flex;
+				align-items: center;
+				gap: 12px;
+				color: #edf7ff;
+				font-weight: 600;
+			}
+
+			.hero-meta-item i {
+				color: var(--gx-cyan);
+				font-size: 1.15rem;
+			}
+
+			/* Main content */
+			.about-content {
+				padding: 95px 0;
+				background: #fff;
+			}
+
+			.gx-section-label {
+				margin-bottom: 14px;
+				color: var(--gx-blue);
+				font-size: 0.76rem;
+				font-weight: 850;
+				letter-spacing: 2px;
+				text-transform: uppercase;
+			}
+
+			.gx-heading {
+				margin-bottom: 25px;
+				color: var(--gx-navy);
+				font-size: clamp(2rem, 3.5vw, 3rem);
+				font-weight: 850;
+				letter-spacing: -1.2px;
+				line-height: 1.2;
+			}
+
+			.gx-heading span {
+				color: var(--gx-blue);
+			}
+
+			.gx-copy p {
+				margin-bottom: 20px;
+				font-size: 1.02rem;
+				line-height: 1.9;
+			}
+
+			.gx-visual {
+				position: relative;
+				min-height: 450px;
+				height: 100%;
+				overflow: hidden;
+				border-radius: 24px;
+				background: #0a315b;
+				box-shadow: 0 25px 60px rgba(7, 28, 56, 0.13);
+			}
+
+			.gx-visual img {
+				position: absolute;
+				inset: 0;
+				width: 100%;
+				height: 100%;
+				object-fit: cover;
+			}
+
+			.gx-visual::after {
+				content: '';
+				position: absolute;
+				inset: 35% 0 0;
+				background: linear-gradient(transparent, rgba(3, 23, 48, 0.95));
+			}
+
+			.gx-visual-caption {
+				position: absolute;
+				z-index: 1;
+				right: 22px;
+				bottom: 22px;
+				left: 22px;
+				display: flex;
+				align-items: center;
+				gap: 16px;
+				padding: 20px;
+				border: 1px solid rgba(255, 255, 255, 0.17);
+				border-radius: 15px;
+				color: #fff;
+				background: rgba(5, 31, 63, 0.8);
+				backdrop-filter: blur(12px);
+			}
+
+			.gx-visual-caption i {
+				color: var(--gx-cyan);
+				font-size: 2rem;
+			}
+
+			.gx-visual-caption strong {
+				display: block;
+				line-height: 1.5;
+			}
+
+			.gx-visual-caption span {
+				color: #cce3f7;
+				font-size: 0.88rem;
+			}
+
+			/* Dark impact section */
+			.impact-section {
+				position: relative;
+				overflow: hidden;
+				padding: 80px 0;
+				color: #fff;
+				background: var(--gx-navy);
+			}
+
+			.impact-section::before {
+				content: '';
+				position: absolute;
+				width: 420px;
+				height: 420px;
+				top: -260px;
+				right: 8%;
+				border: 1px solid rgba(54, 211, 244, 0.18);
+				border-radius: 50%;
+				box-shadow: 0 0 0 50px rgba(54, 211, 244, 0.025);
+			}
+
+			.impact-section .gx-heading {
+				color: #fff;
+				margin-bottom: 16px;
+			}
+
+			.impact-description {
+				max-width: 750px;
+				margin: 0 auto;
+				color: #c8d9eb;
+				font-size: 1.06rem;
+			}
+
+			.impact-icon {
+				display: grid;
+				place-items: center;
+				width: 65px;
+				height: 65px;
+				margin: 0 auto 20px;
+				border: 1px solid rgba(54, 211, 244, 0.35);
+				border-radius: 18px;
+				color: var(--gx-cyan);
+				background: rgba(54, 211, 244, 0.08);
+				font-size: 1.6rem;
+			}
+
+			/* Event information */
+			.event-info {
+				padding: 65px 0;
+				background: var(--gx-light);
+			}
+
+			.event-info-card {
+				display: flex;
+				align-items: center;
+				gap: 20px;
+				height: 100%;
+				padding: 27px;
+				border: 1px solid #e0ebf7;
+				border-radius: 18px;
+				background: #fff;
+				transition:
+					transform 0.25s,
+					box-shadow 0.25s;
+			}
+
+			.event-info-card:hover {
+				transform: translateY(-4px);
+				box-shadow: 0 15px 35px rgba(7, 28, 56, 0.07);
+			}
+
+			.event-info-icon {
+				display: grid;
+				place-items: center;
+				flex-shrink: 0;
+				width: 58px;
+				height: 58px;
+				border-radius: 16px;
+				color: var(--gx-blue);
+				background: #e9f4ff;
+				font-size: 1.45rem;
+			}
+
+			.event-info-card h3 {
+				margin-bottom: 5px;
+				color: var(--gx-navy);
+				font-size: 0.83rem;
+				font-weight: 800;
+				letter-spacing: 1px;
+				text-transform: uppercase;
+			}
+
+			.event-info-card p {
+				margin: 0;
+				color: #405875;
+				font-weight: 650;
+			}
+
+			/* Footer */
+			.gx-footer {
+				padding: 30px 0;
+				color: #bdcfe3;
+				background: #031126;
+				font-size: 0.88rem;
+			}
+
+			.gx-footer-brand {
+				color: #fff;
+				font-weight: 800;
+				font-size: 1.1rem;
+			}
+
+			.gx-footer a {
+				color: #d5e8fb;
+				text-decoration: none;
+			}
+
+			.gx-footer a:hover {
+				color: var(--gx-cyan);
+			}
+
+			@media (max-width: 991.98px) {
+				.about-hero {
+					padding: 90px 0 75px;
+				}
+
+				.about-content {
+					padding: 70px 0;
+				}
+
+				.gx-visual {
+					min-height: 390px;
+				}
+
+				.gx-navbar .navbar-collapse {
+					padding-top: 15px;
+				}
+			}
+
+			@media (max-width: 575.98px) {
+				.gx-brand {
+					font-size: 1.2rem;
+				}
+
+				.gx-brand small {
+					font-size: 0.58rem;
+				}
+
+				.about-hero {
+					padding: 75px 0 65px;
+				}
+
+				.about-hero h1 {
+					letter-spacing: -1px;
+				}
+
+				.hero-meta {
+					flex-direction: column;
+					gap: 14px;
+				}
+
+				.about-content {
+					padding: 55px 0;
+				}
+
+				.gx-visual {
+					min-height: 340px;
+					border-radius: 18px;
+				}
+
+				.impact-section {
+					padding: 60px 0;
+				}
+
+				.event-info {
+					padding: 45px 0;
+				}
+
+				.event-info-card {
+					padding: 20px;
+				}
+			}
+
+			@media (prefers-reduced-motion: reduce) {
+				html {
+					scroll-behavior: auto;
+				}
+
+				*,
+				*::before,
+				*::after {
+					transition-duration: 0.01ms !important;
+				}
+			}
+		</style>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			rel="stylesheet"
+			href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&display=swap"
+		/>
+		<link rel="stylesheet" href="./assets/css/premium.css" />
+		<script defer src="./assets/vendor/gsap.min.js"></script>
+		<script defer src="./assets/vendor/scrolltrigger.min.js"></script>
+		<script defer src="./assets/js/premium.js"></script>
+		<link rel="stylesheet" href="./assets/css/dark.css" />
+		<script defer src="./assets/vendor/particles.min.js"></script>
+		<script defer src="./assets/js/atmosphere.js"></script>
+	</head>
+
+	<body>
+		<!-- Navigation -->
+		<nav class="navbar navbar-expand-lg gx-navbar sticky-top">
+			<div class="container">
+				<a class="gx-brand" href="index.html" aria-label="GeneX Summit home">
+					<span class="gx-brand-icon">
+						<i class="fa-solid fa-dna"></i>
+					</span>
+					<span>
+						GeneX
+						<small>CellX SUMMIT 2027</small>
+					</span>
+
+					<!-- <span class="brand-mark"><i class="fa-solid fa-dna"></i></span> -->
+					<!-- <span>GeneX
+            <small
+              class="d-block fw-semibold"
+              style="font-size: 0.7rem; letter-spacing: 0.02em"
+              >COMMERCIALIZATION SUMMIT 2027</small></span> -->
+					<!-- <span>  <img src="assets/prism_logo_dark.png" alt="" srcset="" style="width: 579%;"> </span>   -->
+				</a>
+
+				<button
+					class="navbar-toggler"
+					type="button"
+					data-bs-toggle="collapse"
+					data-bs-target="#gxNavigation"
+					aria-controls="gxNavigation"
+					aria-expanded="false"
+					aria-label="Toggle navigation"
+				>
+					<span class="navbar-toggler-icon"></span>
+				</button>
+
+				<div class="collapse navbar-collapse" id="gxNavigation">
+					<ul class="navbar-nav ms-auto align-items-lg-center">
+						<li class="nav-item">
+							<a class="nav-link" href="index.html">Home</a>
+						</li>
+
+						<li class="nav-item">
+							<a class="nav-link" href="about.html" aria-current="page">About</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="chair.html">Chair</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="key-topics.html">Key Topics</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="abstract-submission.html"
+								>Abstract Submission</a
+							>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="program.html">Program</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="sponsors.html">Sponsors</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="venue.html">Venue</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="contact.html">Contact</a>
+						</li>
+						<li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+							<a class="gx-btn" href="registration_form.html">
+								Register Now <i class="fa-solid fa-arrow-right"></i>
+							</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</nav>
+
+		<!-- Hero -->
+		<header class="about-hero">
+			<div class="container">
+				<div class="gx-eyebrow">Executive Welcome &amp; Event Overview</div>
+
+				<h1>
+					Connecting Academic Discovery
+					<span>with Commercial Application</span>
+				</h1>
+
+				<p class="hero-description">
+					The GeneX & CellX Summit 2027 addresses the critical friction points preventing
+					human-led academic genetic research from becoming scalable commercial
+					enterprises.
+				</p>
+
+				<div class="hero-meta">
+					<div class="hero-meta-item">
+						<i class="fa-regular fa-calendar-check"></i>
+						<span>September 20–22, 2027</span>
+					</div>
+
+					<div class="hero-meta-item">
+						<i class="fa-solid fa-location-dot"></i>
+						<span>Melbourne, Victoria, Australia</span>
+					</div>
+				</div>
+			</div>
+		</header>
+
+		<!-- About content -->
+		<main>
+			<section class="about-content">
+				<div class="container">
+					<div class="row g-5 align-items-center">
+						<div class="col-lg-7">
+							<div class="gx-section-label">About the Summit</div>
+
+							<h2 class="gx-heading">
+								From Discovery
+								<span>to Global Impact</span>
+							</h2>
+
+							<div class="gx-copy">
+								<p>
+									The GeneX & CellX Summit 2027 addresses the critical friction
+									points preventing human-led academic genetic research from
+									becoming scalable commercial enterprises.
+								</p>
+
+								<p>
+									While scientific discovery remains exceptionally strong,
+									translating benchtop genetic platforms into commercial therapies
+									often fails due to complex IP landscapes, biomanufacturing
+									scale-up bottlenecks, intricate regulatory frameworks, and
+									unsustainable pricing models.
+								</p>
+
+								<p>
+									Over three structured days in Melbourne’s world-class Biomedical
+									Precinct, GeneX 2027 brings together leaders across genome
+									engineering, technology transfer, regulatory affairs,
+									bioprocessing, and biopharma venture capital to bridge the gap
+									between academic research and commercial application.
+								</p>
+							</div>
+						</div>
+
+						<div class="col-lg-5">
+							<div class="gx-visual">
+								<img
+									src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+									alt="Genetic research and biotechnology laboratory"
+									loading="lazy"
+								/>
+
+								<div class="gx-visual-caption">
+									<i class="fa-solid fa-dna"></i>
+									<div>
+										<strong>From Academic Research</strong>
+										<span>To Commercial Application</span>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- Dark section -->
+			<section class="impact-section">
+				<div class="container text-center">
+					<div class="gx-eyebrow justify-content-center">
+						From Research to Real-World Impact
+					</div>
+
+					<h2 class="gx-heading mt-3">
+						Turning Scientific Discovery<br class="d-none d-md-block" />
+						into Commercial Application
+					</h2>
+
+					<p class="impact-description">
+						Bringing together leaders across genome engineering, technology transfer,
+						regulatory affairs, bioprocessing, and biopharma venture capital.
+					</p>
+
+					<div class="row g-4 mt-5">
+						<div class="col-6 col-lg-3">
+							<div class="impact-icon">
+								<i class="fa-solid fa-dna"></i>
+							</div>
+							<h3 class="h6 fw-bold text-white">Genome Engineering</h3>
+						</div>
+
+						<div class="col-6 col-lg-3">
+							<div class="impact-icon">
+								<i class="fa-solid fa-arrows-rotate"></i>
+							</div>
+							<h3 class="h6 fw-bold text-white">Technology Transfer</h3>
+						</div>
+
+						<div class="col-6 col-lg-3">
+							<div class="impact-icon">
+								<i class="fa-solid fa-shield-halved"></i>
+							</div>
+							<h3 class="h6 fw-bold text-white">Regulatory Affairs</h3>
+						</div>
+
+						<div class="col-6 col-lg-3">
+							<div class="impact-icon">
+								<i class="fa-solid fa-flask"></i>
+							</div>
+							<h3 class="h6 fw-bold text-white">Bioprocessing</h3>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- Event information -->
+			<section class="event-info">
+				<div class="container">
+					<div class="row g-4">
+						<div class="col-md-6">
+							<div class="event-info-card">
+								<div class="event-info-icon">
+									<i class="fa-regular fa-calendar-days"></i>
+								</div>
+								<div>
+									<h3>Dates</h3>
+									<p>September 20–22, 2027</p>
+								</div>
+							</div>
+						</div>
+
+						<div class="col-md-6">
+							<div class="event-info-card">
+								<div class="event-info-icon">
+									<i class="fa-solid fa-location-dot"></i>
+								</div>
+								<div>
+									<h3>Location</h3>
+									<p>Melbourne, Victoria, Australia</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<!-- Footer -->
+		<footer class="genex-footer">
+			<div class="container">
+				<div class="row gy-5">
+					<!-- COLUMN 1: COMPANY INFORMATION -->
+					<div class="col-lg-4 col-md-6">
+						<div class="footer-brand">
+							<!-- Company Logo -->
+							<a href="https://www.scientificprism.com/" class="footer-logo">
+								<img
+									src="assets/prism_logo_footer.png"
+									alt="Prism"
+									class="img-fluid"
+								/>
+							</a>
+
+							<!-- <h4 class="footer-company-name">
+                        GeneX  & CellX Summit 2027
+                    </h4> -->
+
+							<p class="footer-description">
+								PRISM takes pride to connect the empirical and systematic minds of
+								both the budding researchers and the experience scientists help
+								promote change in the world for a better human welfare.
+							</p>
+
+							<ul class="footer-contact-list">
+								<li>
+									<i class="fa-solid fa-location-dot"></i>
+									<span> 302/480 Collins Street, Melbourne, VIC 3000 </span>
+								</li>
+
+								<li>
+									<i class="fa-solid fa-phone"></i>
+									<a href="tel:+61 416 000 202"> +61 416 000 202 </a>
+								</li>
+
+								<li>
+									<i class="fa-solid fa-envelope"></i>
+									<a href="mailto:writeus@scientificprism.com">
+										writeus@scientificprism.com
+									</a>
+								</li>
+							</ul>
+
+							<!-- Social Links -->
+							<div class="footer-social-links">
+								<a
+									href="https://www.linkedin.com/company/genex-commercialization-summit-2027/posts/?viewAsMember=true"
+									aria-label="LinkedIn"
+								>
+									<i class="fa-brands fa-linkedin-in"></i>
+								</a>
+
+								<!-- <a href="#" aria-label="Facebook">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="#" aria-label="X">
+                  <i class="fa-brands fa-x-twitter"></i>
+                </a>
+
+                <a href="#" aria-label="Instagram">
+                  <i class="fa-brands fa-instagram"></i>
+                </a> -->
+							</div>
+						</div>
+					</div>
+
+					<!-- COLUMN 2: QUICK LINKS -->
+					<div class="col-lg-2 col-md-6">
+						<div class="footer-column">
+							<h5 class="footer-heading">Quick Links</h5>
+
+							<ul class="footer-links">
+								<li><a href="index.html">Home</a></li>
+								<li><a href="about.html">About GeneX</a></li>
+								<li><a href="key-topics.html">Key Topics</a></li>
+								<li><a href="program.html">Conference Program</a></li>
+								<li><a href="chair.html">Conference Chair</a></li>
+								<li><a href="registration_form.html">Registration</a></li>
+								<li><a href="contact.html">Contact Us</a></li>
+							</ul>
+						</div>
+					</div>
+
+					<!-- COLUMN 3: CONFERENCE INFORMATION -->
+					<div class="col-lg-3 col-md-6">
+						<div class="footer-column">
+							<h5 class="footer-heading">Conference Information</h5>
+
+							<ul class="footer-links">
+								<li>
+									<a href="registration_form.html"> Registration &amp; Passes </a>
+								</li>
+
+								<li>
+									<a href="abstract-submission.html"> Abstract Submission </a>
+								</li>
+
+								<li>
+									<a href="sponsors.html"> Sponsorship &amp; Exhibition </a>
+								</li>
+
+								<li>
+									<a href="venue.html"> Venue &amp; Accommodation </a>
+								</li>
+
+								<li>
+									<a href="contact.html"> General Enquiries </a>
+								</li>
+							</ul>
+
+							<div class="footer-event-info">
+								<div class="footer-event-icon">
+									<i class="fa-regular fa-calendar-days"></i>
+								</div>
+
+								<div>
+									<span>Conference Dates</span>
+									<strong>September 20–22, 2027</strong>
+								</div>
+							</div>
+
+							<div class="footer-event-info">
+								<div class="footer-event-icon">
+									<i class="fa-solid fa-location-dot"></i>
+								</div>
+
+								<div>
+									<span>Conference Location</span>
+									<strong>Melbourne, Australia</strong>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<!-- COLUMN 4: NEWSLETTER -->
+					<div class="col-lg-3 col-md-6">
+						<div class="footer-column">
+							<h5 class="footer-heading">Stay Connected</h5>
+
+							<p class="footer-newsletter-text">
+								Stay informed about conference announcements, registration
+								deadlines, speakers, and program updates.
+							</p>
+
+							<form
+								class="footer-newsletter-form"
+								action="newsletter.php"
+								method="post"
+							>
+								<label for="footer-newsletter-email" class="visually-hidden">
+									Email address
+								</label>
+
+								<div class="footer-input-group">
+									<input
+										type="email"
+										id="footer-newsletter-email"
+										name="email"
+										placeholder="Enter your email address"
+										autocomplete="email"
+										required
+									/>
+
+									<button type="submit" aria-label="Subscribe to newsletter">
+										<i class="fa-solid fa-arrow-right"></i>
+									</button>
+								</div>
+
+								<div class="footer-privacy-note">
+									<i class="fa-solid fa-shield-halved"></i>
+									Your email will be handled responsibly.
+								</div>
+							</form>
+
+							<div class="footer-sponsor-contact">
+								<span>Sponsorship Enquiries</span>
+								<a href="mailto:sponsors@genexsummit.com.au">
+									sponsors@genexsummit.com.au
+								</a>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- FOOTER BOTTOM -->
+				<div class="footer-bottom">
+					<div class="row align-items-center gy-3">
+						<div class="col-md-6">
+							<p class="footer-copyright">
+								&copy; 2027 GeneX & CellX Summit. All rights reserved.
+							</p>
+						</div>
+
+						<div class="col-md-6">
+							<div class="footer-bottom-links">
+								<a href="privacy-policy.html">Privacy Policy</a>
+								<a href="terms.html">Terms &amp; Conditions</a>
+								<a href="#top" class="footer-back-top">
+									Back to Top <i class="fa-solid fa-arrow-up"></i>
+								</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+	</body>
+</html>

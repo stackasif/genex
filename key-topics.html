@@ -1,0 +1,1206 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta
+			name="description"
+			content="10 Key Topics & Detailed Focus Areas — GeneX & CellX Summit 2027"
+		/>
+		<title>Key Topics | GeneX & CellX Summit 2027</title>
+		<link
+			href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+			rel="stylesheet"
+		/>
+		<link
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+			rel="stylesheet"
+		/>
+
+		<link rel="stylesheet" href="./assets/css/style.css" />
+		<style>
+			:root {
+				--navy: #061b37;
+				--blue: #0878e8;
+				--cyan: #38d5f5;
+				--ink: #142e4d;
+				--muted: #536781;
+				--pale: #f3f8fe;
+				--line: #dce8f5;
+			}
+			* {
+				box-sizing: border-box;
+			}
+			html {
+				scroll-behavior: smooth;
+				scroll-padding-top: 90px;
+			}
+			body {
+				margin: 0;
+				font-family: Inter, 'Segoe UI', Arial, sans-serif;
+				color: var(--muted);
+				line-height: 1.7;
+				background: #fff;
+			}
+			.navbar {
+				padding: 13px 0;
+				background: #fff;
+				box-shadow: 0 5px 25px rgba(5, 28, 56, 0.07);
+			}
+			.brand {
+				display: flex;
+				/* width: 50px; */
+				align-items: center;
+				gap: 10px;
+				color: var(--navy);
+				font-weight: 850;
+				font-size: 1.35rem;
+				text-decoration: none;
+				line-height: 1.05;
+			}
+			.brand-icon {
+				display: grid;
+				place-items: center;
+				width: 43px;
+				height: 43px;
+				color: #fff;
+				background: linear-gradient(135deg, var(--blue), var(--cyan));
+				border-radius: 13px;
+			}
+			.brand small {
+				display: block;
+				font-size: 0.61rem;
+				letter-spacing: 0.65px;
+				margin-top: 5px;
+			}
+			.navbar .nav-link {
+				font-size: 0.9rem;
+				font-weight: 650;
+				color: #25425f;
+				padding: 10px 12px !important;
+			}
+			.navbar .nav-link:hover,
+			.navbar .nav-link.active {
+				color: var(--blue);
+			}
+			.btn-gx {
+				display: inline-flex;
+				align-items: center;
+				justify-content: center;
+				gap: 10px;
+				padding: 12px 22px;
+				border-radius: 50px;
+				background: var(--blue);
+				border: 1px solid var(--blue);
+				color: #fff;
+				text-decoration: none;
+				font-weight: 750;
+				transition: 0.25s;
+			}
+			.btn-gx:hover {
+				background: #0563c5;
+				color: #fff;
+				transform: translateY(-2px);
+			}
+			.topics-hero {
+				position: relative;
+				isolation: isolate;
+				overflow: hidden;
+				padding: 94px 0 85px;
+				color: #fff;
+				background:
+					radial-gradient(circle at 82% 20%, rgba(20, 137, 225, 0.25), transparent 30%),
+					linear-gradient(125deg, #031329, #082c54 65%, #07518a);
+			}
+			.topics-hero:before {
+				content: '';
+				position: absolute;
+				z-index: -1;
+				right: -130px;
+				top: -260px;
+				width: 560px;
+				height: 560px;
+				border: 1px solid rgba(56, 213, 245, 0.2);
+				border-radius: 50%;
+				box-shadow:
+					0 0 0 50px rgba(56, 213, 245, 0.03),
+					0 0 0 100px rgba(56, 213, 245, 0.02);
+			}
+			.eyebrow {
+				display: inline-flex;
+				align-items: center;
+				gap: 10px;
+				color: var(--cyan);
+				font-size: 0.76rem;
+				font-weight: 850;
+				letter-spacing: 2.2px;
+				text-transform: uppercase;
+			}
+			.eyebrow:before {
+				content: '';
+				width: 26px;
+				height: 2px;
+				background: currentColor;
+			}
+			.topics-hero h1 {
+				max-width: 850px;
+				margin: 19px 0;
+				font-size: clamp(2.5rem, 5.2vw, 4.4rem);
+				line-height: 1.08;
+				letter-spacing: -1.8px;
+				font-weight: 850;
+			}
+			.topics-hero h1 span {
+				color: var(--cyan);
+			}
+			.topics-hero p {
+				max-width: 780px;
+				color: #d2e4f6;
+				font-size: 1.08rem;
+				margin: 0;
+			}
+			.section-title {
+				color: var(--navy);
+				font-weight: 850;
+				letter-spacing: -1.1px;
+				line-height: 1.2;
+				font-size: clamp(2rem, 3.5vw, 2.9rem);
+			}
+			.topic-section {
+				padding: 78px 0;
+				background: #fff;
+				background: var(--navy) url('assets/key-topic-bg.png') center/cover no-repeat;
+			}
+			.topic-section:before {
+				content: '';
+				position: absolute;
+				inset: 0;
+				z-index: -1;
+				background: linear-gradient(
+					90deg,
+					rgba(3, 27, 58, 0.96) 0%,
+					rgba(4, 38, 78, 0.82) 44%,
+					rgba(4, 38, 78, 0.15) 100%
+				);
+			}
+			.topic-card {
+				height: 100%;
+				border: 1px solid var(--line);
+				border-radius: 17px;
+				padding: 26px;
+				background: #fff;
+				box-shadow: 0 10px 30px rgba(6, 27, 55, 0.035);
+				transition:
+					transform 0.25s,
+					box-shadow 0.25s,
+					border-color 0.25s;
+			}
+			.topic-card:hover {
+				transform: translateY(-5px);
+				border-color: #9ccfff;
+				box-shadow: 0 20px 45px rgba(6, 27, 55, 0.09);
+			}
+			.topic-top {
+				display: flex;
+				align-items: center;
+				justify-content: space-between;
+				gap: 12px;
+				margin-bottom: 20px;
+			}
+			.topic-number {
+				width: 43px;
+				height: 43px;
+				display: grid;
+				place-items: center;
+				border-radius: 13px;
+				color: #fff;
+				font-weight: 850;
+				background: linear-gradient(135deg, #0878e8, #31b9ef);
+				box-shadow: 0 7px 15px rgba(8, 120, 232, 0.18);
+			}
+			.topic-icon {
+				width: 45px;
+				height: 45px;
+				display: grid;
+				place-items: center;
+				border-radius: 14px;
+				background: #edf6ff;
+				color: var(--blue);
+				font-size: 1.2rem;
+			}
+			.topic-card h3 {
+				color: var(--navy);
+				font-size: 1.16rem;
+				line-height: 1.4;
+				font-weight: 850;
+				margin: 0 0 18px;
+			}
+			.topic-card h4 {
+				font-size: 0.9rem;
+				color: #143c68;
+				font-weight: 850;
+				margin: 22px 0 9px;
+			}
+			.topic-card ul {
+				padding-left: 1.15rem;
+				margin-bottom: 0;
+			}
+			.topic-card li {
+				padding-left: 2px;
+				margin-bottom: 8px;
+				font-size: 0.91rem;
+				line-height: 1.6;
+			}
+			.topic-card li::marker {
+				color: var(--blue);
+			}
+			.topic-proof {
+				margin-top: 22px;
+				padding: 16px;
+				border-radius: 12px;
+				background: #f0f7ff;
+				border-left: 3px solid var(--blue);
+			}
+			.topic-proof strong,
+			.topic-why strong {
+				display: block;
+				color: #123d6a;
+				font-size: 0.84rem;
+				margin-bottom: 5px;
+			}
+			.topic-proof p,
+			.topic-why p {
+				font-size: 0.88rem;
+				line-height: 1.65;
+				margin: 0;
+			}
+			.topic-why {
+				margin-top: 14px;
+				padding-top: 14px;
+				border-top: 1px solid #e8eff7;
+			}
+			.topic-card:nth-child(3n + 2) .topic-number {
+				background: linear-gradient(135deg, #079c88, #40c5a9);
+			}
+			.topic-card:nth-child(3n) .topic-number {
+				background: linear-gradient(135deg, #0862bc, #24a9d5);
+			}
+			.cta-band {
+				padding: 54px 0;
+				background: linear-gradient(115deg, #04152e, #083b70);
+				color: #fff;
+			}
+			.cta-band h2 {
+				font-size: clamp(1.5rem, 2.7vw, 2.1rem);
+				font-weight: 850;
+				color: #fff;
+			}
+			.cta-band p {
+				color: #c9dcef;
+				margin: 0;
+			}
+			footer {
+				padding: 26px 0;
+				background: #020e20;
+				color: #b8cce1;
+				font-size: 0.88rem;
+			}
+			footer a {
+				color: #e1efff;
+				text-decoration: none;
+			}
+			footer a:hover {
+				color: var(--cyan);
+			}
+			@media (max-width: 767.98px) {
+				.topics-hero {
+					padding: 75px 0 65px;
+				}
+				.topic-section {
+					padding: 54px 0;
+				}
+				.topic-card {
+					padding: 22px;
+				}
+				.topics-hero h1 {
+					letter-spacing: -1px;
+				}
+			}
+			@media (prefers-reduced-motion: reduce) {
+				html {
+					scroll-behavior: auto;
+				}
+				*,
+				*:before,
+				*:after {
+					transition: none !important;
+				}
+			}
+		</style>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			rel="stylesheet"
+			href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&display=swap"
+		/>
+		<link rel="stylesheet" href="./assets/css/premium.css" />
+		<script defer src="./assets/vendor/gsap.min.js"></script>
+		<script defer src="./assets/vendor/scrolltrigger.min.js"></script>
+		<script defer src="./assets/js/premium.js"></script>
+		<link rel="stylesheet" href="./assets/css/dark.css" />
+		<script defer src="./assets/vendor/particles.min.js"></script>
+		<script defer src="./assets/js/atmosphere.js"></script>
+	</head>
+	<body>
+		<nav class="navbar navbar-expand-lg sticky-top">
+			<div class="container">
+				<a class="brand" href="index.html" aria-label="GeneX home">
+					<span class="brand-icon"><i class="fa-solid fa-dna"></i></span
+					><span>GeneX <small> CellX Summit 2027</small></span>
+					<!-- <span>  <img src="assets/prism_logo_dark.png" alt="" srcset="" style="width: 579%;"> </span>   -->
+				</a>
+				<button
+					class="navbar-toggler"
+					type="button"
+					data-bs-toggle="collapse"
+					data-bs-target="#mainNav"
+					aria-controls="mainNav"
+					aria-expanded="false"
+					aria-label="Toggle navigation"
+				>
+					<span class="navbar-toggler-icon"></span>
+				</button>
+				<div class="collapse navbar-collapse" id="mainNav">
+					<ul class="navbar-nav ms-auto align-items-lg-center">
+						<li class="nav-item">
+							<a class="nav-link" href="index.html">Home</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="about.html">About</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="chair.html">Chair</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="key-topics.html" aria-current="page"
+								>Key Topics</a
+							>
+						</li>
+
+						<li class="nav-item">
+							<a class="nav-link" href="abstract-submission.html"
+								>Abstract Submission</a
+							>
+						</li>
+
+						<li class="nav-item">
+							<a class="nav-link" href="program.html">Program</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="sponsors.html">Sponsors</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="venue.html">Venue</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="contact.html">Contact</a>
+						</li>
+						<li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+							<a class="btn-gx" href="registration_form.html"
+								>Register Now <i class="fa-solid fa-arrow-right"></i
+							></a>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</nav>
+		<header class="topics-hero">
+			<div class="container">
+				<div class="eyebrow">10 Key Topics &amp; Detailed Focus Areas</div>
+				<h1>Shaping the Future of <span>Gene Commercialization</span></h1>
+				<p>
+					Explore the strategic and operational challenges involved in moving genetic
+					research from academic discovery into commercial therapies.
+				</p>
+				<a class="btn btn-primary mt-4" href="#topic-list">Browse the 10 Topics</a>
+			</div>
+		</header>
+		<section class="topic-section" id="topic-list">
+			<div class="container">
+				<div class="gx-topics-list-heading mb-4">
+					<h2 class="section-title mb-0">10 Key Topics &amp; Detailed Focus Areas</h2>
+				</div>
+				<div class="row g-4">
+					<div class="col-lg-6" id="topic-01">
+						<article class="topic-card">
+							<div class="topic-top">
+								<span class="topic-number">01</span
+								><span class="topic-icon"
+									><i class="fa-solid fa-lightbulb"></i
+								></span>
+							</div>
+							<h3>Intellectual Property (IP) Strategy & Spin-Off Mechanics</h3>
+							<ul>
+								<li>
+									Patentability of Genetic Vectors: Securing robust IP protection
+									for modified viral vectors (AAVs, lentiviruses) vs. target gene
+									constructs.
+								</li>
+								<li>
+									Freedom to Operate (FTO) Analyses: Navigating complex global
+									patent landscapes around core CRISPR/Cas9, base editing, and
+									prime editing systems.
+								</li>
+								<li>
+									University Technology Transfer: Structuring spin-off equity,
+									exclusive vs. non-exclusive licenses, and anti-dilution clauses
+									between academic institutions and founder scientists.
+								</li>
+								<li>
+									Defensive Patent Thickets: Building patent portfolios around
+									delivery systems, formulations, and novel manufacturing
+									pathways.
+								</li>
+								<li>
+									Trade Secret Protection: Balancing public academic publication
+									pressures with proprietary manufacturing processes and
+									bioengineering know-how.
+								</li>
+							</ul>
+							<div class="topic-proof">
+								<strong>The Proof:</strong>
+								<p>
+									CRISPR technology patent battles between UC Berkeley and the
+									Broad Institute demonstrated that a single ambiguity in
+									university technology licensing can delay multi-billion dollar
+									clinical developments by years.
+								</p>
+							</div>
+							<div class="topic-why">
+								<strong>Why Include It:</strong>
+								<p>
+									Academic founders frequently publish data before filing
+									provisional patents, permanently destroying commercial
+									patentability. Delegates must learn how to protect biological IP
+									(like vectors and gRNAs) before entering the public domain.
+								</p>
+							</div>
+						</article>
+					</div>
+					<div class="col-lg-6" id="topic-02">
+						<article class="topic-card">
+							<div class="topic-top">
+								<span class="topic-number">02</span
+								><span class="topic-icon"
+									><i class="fa-solid fa-shield-halved"></i
+								></span>
+							</div>
+							<h3>Preclinical-to-Clinical Regulatory Pathways</h3>
+							<ul>
+								<li>
+									Accelerated Approval Mechanisms: Leveraging TGA provisional
+									approvals (Australia), FDA Breakthrough/RMAT designations (US),
+									and EMA PRIME frameworks (EU).
+								</li>
+								<li>
+									Good Laboratory Practice (GLP) Biodistribution: Designing
+									preclinical animal models to demonstrate on-target cell tropism
+									and lack of off-target toxicity.
+								</li>
+								<li>
+									Adaptive Clinical Trial Design: Structuring small-cohort, Phase
+									I/II master protocols for rare monogenic diseases where standard
+									placebo arms are unviable.
+								</li>
+								<li>
+									Immunogenicity & Off-Target Profiling: Meeting global regulatory
+									standards for vector immunity and genomic integrity
+									post-editing.
+								</li>
+								<li>
+									Harmonization Across Jurisdictions: Managing multi-region
+									IND/CTA filings for international, multi-center gene therapy
+									clinical trials.
+								</li>
+							</ul>
+							<div class="topic-proof">
+								<strong>The Proof:</strong>
+								<p>
+									According to clinical trial statistics, over 80% of novel
+									biotech platforms fail during the transition from animal models
+									to Phase I trials due to unpredicted off-target toxicity or
+									immunogenicity.
+								</p>
+							</div>
+							<div class="topic-why">
+								<strong>Why Include It:</strong>
+								<p>
+									Regulatory agencies like the FDA, EMA, and Australia's TGA
+									require complex, non-traditional trial designs for gene
+									therapies. Understanding accelerated designations (such as RMAT
+									or PRIME) cuts years off development timelines.
+								</p>
+							</div>
+						</article>
+					</div>
+					<div class="col-lg-6" id="topic-03">
+						<article class="topic-card">
+							<div class="topic-top">
+								<span class="topic-number">03</span
+								><span class="topic-icon"
+									><i class="fa-solid fa-chart-line"></i
+								></span>
+							</div>
+							<h3>Commercialization Models & Health Economics</h3>
+							<ul>
+								<li>
+									Value-Based & Installment Pricing: Developing non-traditional
+									reimbursement models for single-dose, curative gene therapies.
+								</li>
+								<li>
+									Payer & HTA Strategy: Conducting Health Technology Assessments
+									(HTA) to demonstrate long-term quality-adjusted life-year (QALY)
+									gains to national insurers.
+								</li>
+								<li>
+									Orphan Drug Commercialization: Designing lean, targeted
+									commercial sales forces and specialized center-of-excellence
+									delivery networks.
+								</li>
+								<li>
+									Risk-Sharing Agreements: Structuring outcome-contingent rebates
+									between biopharma firms and public healthcare bodies (e.g.,
+									Australian PBS, US Medicare).
+								</li>
+								<li>
+									Cross-Subsidization Strategies: Balancing ultra-rare pediatric
+									indications with larger, polygenic adult therapeutic markets to
+									maintain portfolio solvency.
+								</li>
+							</ul>
+							<div class="topic-proof">
+								<strong>The Proof:</strong>
+								<p>
+									Early gene therapies like Glybera were commercially withdrawn
+									from the market despite scientific efficacy because their
+									single-dose $1 million+ upfront price tag was rejected by health
+									insurers.
+								</p>
+							</div>
+							<div class="topic-why">
+								<strong>Why Include It:</strong>
+								<p>
+									Gene therapies cure diseases in a single dose, which eliminates
+									the recurring-revenue model traditional pharma relies on.
+									Business leaders must master value-based annuity payments and
+									risk-sharing models to survive.
+								</p>
+							</div>
+						</article>
+					</div>
+					<div class="col-lg-6" id="topic-04">
+						<article class="topic-card">
+							<div class="topic-top">
+								<span class="topic-number">04</span
+								><span class="topic-icon"><i class="fa-solid fa-gears"></i></span>
+							</div>
+							<h3>Advanced Biomanufacturing & Scalability (CMC)</h3>
+							<ul>
+								<li>
+									Viral Vector Yield Optimization: Transitioning from academic
+									adherent cell culture flasks to industrial suspension
+									bioreactors.
+								</li>
+								<li>
+									Non-Viral Delivery Innovations: Commercializing Lipid
+									Nanoparticles (LNPs) and novel polymeric carriers to bypass
+									viral vector shortages.
+								</li>
+								<li>
+									Autologous vs. Allogeneic Scaling: Managing the high cost and
+									logistical complexity of patient-specific therapies vs.
+									off-the-shelf donor lines.
+								</li>
+								<li>
+									Analytical Assay Development: Standardizing lot-release assays
+									for viral full-to-empty capsid ratios and vector genome potency.
+								</li>
+								<li>
+									cGMP Compliance & CDMO Selection: Deciding when to build
+									internal GMP facilities vs. outsourcing to Contract Development
+									and Manufacturing Organizations.
+								</li>
+							</ul>
+							<div class="topic-proof">
+								<strong>The Proof:</strong>
+								<p>
+									Chemistry, Manufacturing, and Controls (CMC) issues cause over
+									50% of regulatory holds and trial delays in gene therapy
+									clinical filings.
+								</p>
+							</div>
+							<div class="topic-why">
+								<strong>Why Include It:</strong>
+								<p>
+									Moving a viral vector from an academic laboratory flask into an
+									industrial 2,000-Liter suspension bioreactor frequently alters
+									the purity and potency of the biological product, risking total
+									trial failure if not managed early.
+								</p>
+							</div>
+						</article>
+					</div>
+					<div class="col-lg-6" id="topic-05">
+						<article class="topic-card">
+							<div class="topic-top">
+								<span class="topic-number">05</span
+								><span class="topic-icon"
+									><i class="fa-solid fa-hand-holding-dollar"></i
+								></span>
+							</div>
+							<h3>Venture Capital, Investment & Deal Structuring</h3>
+							<ul>
+								<li>
+									Academic Seed & Series A Pitching: Translating complex genomic
+									mechanisms into commercial value propositions, market sizing,
+									and milestone roadmaps.
+								</li>
+								<li>
+									Non-Dilutive Grant Leveraging: Combining government funding
+									(e.g., MRFF, NHMRC, NIH) with early-stage venture capital.
+								</li>
+								<li>
+									Corporate Venture Capital (CVC): Partnering with major
+									pharmaceutical venture arms early in academic discovery phases.
+								</li>
+								<li>
+									Valuation & De-Risking Milestones: Setting scientific valuation
+									inflection points (in vivo proof-of-concept, IND clearance,
+									Phase I safety).
+								</li>
+								<li>
+									Strategic Licensing & M&A: Negotiating option agreements,
+									co-development deals, and buyout terms with global biopharma
+									players.
+								</li>
+							</ul>
+							<div class="topic-proof">
+								<strong>The Proof:</strong>
+								<p>
+									Global venture capital investment in gene editing and cell
+									therapies exceeds billions annually, but less than 5% of
+									university spin-off proposals successfully secure Series A
+									funding.
+								</p>
+							</div>
+							<div class="topic-why">
+								<strong>Why Include It:</strong>
+								<p>
+									Academics often pitch scientific novelty rather than market
+									size, regulatory milestones, and risk-mitigation strategies.
+									This topic teaches researchers how to pitch in terms biopharma
+									investors evaluate.
+								</p>
+							</div>
+						</article>
+					</div>
+					<div class="col-lg-6" id="topic-06">
+						<article class="topic-card">
+							<div class="topic-top">
+								<span class="topic-number">06</span
+								><span class="topic-icon"
+									><i class="fa-solid fa-scale-balanced"></i
+								></span>
+							</div>
+							<h3>Bioethics, Governance & Public Trust</h3>
+							<ul>
+								<li>
+									Somatic vs. Germline Editing Boundaries: Navigating
+									international scientific consensus and regulatory prohibitions
+									on inherited genetic modifications.
+								</li>
+								<li>
+									Global Health Equity & Pricing Access: Addressing disparities in
+									providing million-dollar gene therapies to low- and
+									middle-income countries.
+								</li>
+								<li>
+									Informed Consent in Genetic Trials: Structuring long-term trial
+									follow-ups (up to 15 years) for permanent genetic changes.
+								</li>
+								<li>
+									Data Privacy & Genomic Biobanks: Managing patient privacy,
+									genomic data ownership, and secondary research rights in
+									commercial database partnerships.
+								</li>
+								<li>
+									Combatting Direct-to-Consumer Unregulated Therapies: Protecting
+									market integrity against non-evidence-based cell and gene
+									clinics.
+								</li>
+							</ul>
+							<div class="topic-proof">
+								<strong>The Proof:</strong>
+								<p>
+									Regulatory crackdowns on unregulated stem cell clinics and
+									public pushback against gene editing demonstrate that ethical
+									missteps can trigger restrictive legislation that freezes whole
+									sub-fields of research.
+								</p>
+							</div>
+							<div class="topic-why">
+								<strong>Why Include It:</strong>
+								<p>
+									Navigating somatic versus germline boundaries and resolving
+									genomic data privacy concerns are required to maintain the
+									social license to operate and secure long-term public and
+									institutional funding.
+								</p>
+							</div>
+						</article>
+					</div>
+					<div class="col-lg-6" id="topic-07">
+						<article class="topic-card">
+							<div class="topic-top">
+								<span class="topic-number">07</span
+								><span class="topic-icon"><i class="fa-solid fa-dna"></i></span>
+							</div>
+							<h3>Next-Generation Gene Editing Platforms</h3>
+							<ul>
+								<li>
+									Base & Prime Editing Platforms: Moving beyond double-stranded
+									DNA breaks to precise single-nucleotide corrections without
+									donor DNA.
+								</li>
+								<li>
+									Epigenetic Editing: Commercializing gene silencing and
+									activation approaches that alter expression without modifying
+									underlying DNA sequences.
+								</li>
+								<li>
+									In Vivo Gene Editing: Transitioning from expensive ex vivo cell
+									manipulation to direct patient administration.
+								</li>
+								<li>
+									Multiplex Genome Engineering: Simultaneously knocking out or
+									inserting multiple genes for complex biological targets (e.g.,
+									universal CAR-T cells).
+								</li>
+								<li>
+									AI-Guided Guide RNA (gRNA) Design: Utilizing machine learning
+									models to predict on-target efficiency and minimize off-target
+									genomic cleavage.
+								</li>
+							</ul>
+							<div class="topic-proof">
+								<strong>The Proof:</strong>
+								<p>
+									The global CRISPR and next-generation gene-editing market is
+									projected to expand significantly over the next decade.
+								</p>
+							</div>
+							<div class="topic-why">
+								<strong>Why Include It:</strong>
+								<p>
+									Standard CRISPR-Cas9 creates double-stranded DNA breaks, which
+									carry risks of large genomic deletions. Newer platforms like
+									base editing, prime editing, and epigenetic editing represent
+									the incoming wave of commercial investment.
+								</p>
+							</div>
+						</article>
+					</div>
+					<div class="col-lg-6" id="topic-08">
+						<article class="topic-card">
+							<div class="topic-top">
+								<span class="topic-number">08</span
+								><span class="topic-icon"
+									><i class="fa-solid fa-truck-fast"></i
+								></span>
+							</div>
+							<h3>Supply Chain, Logistics & Clinical Integration</h3>
+							<ul>
+								<li>
+									Cryogenic Cold-Chain Logistics: Managing ultra-low temperature,
+									uninterrupted supply chains for live genetic vector products.
+								</li>
+								<li>
+									Vein-to-Vein Logistics Tracking: Ensuring strict
+									chain-of-custody and chain-of-identity protocols for
+									patient-derived materials in autologous therapies.
+								</li>
+								<li>
+									Clinical Site Accreditation: Establishing specialized hospital
+									infrastructure and training medical staff for safe vector
+									administration.
+								</li>
+								<li>
+									Post-Market Pharmacovigilance: Building registry systems to
+									track real-world safety and long-term durability over
+									multi-decade periods.
+								</li>
+								<li>
+									Regional Hub Manufacturing: Setting up localized
+									biomanufacturing nodes (e.g., Melbourne's precinct) to serve
+									Asia-Pacific clinical hubs.
+								</li>
+							</ul>
+							<div class="topic-proof">
+								<strong>The Proof:</strong>
+								<p>
+									For autologous (patient-specific) gene therapies, the
+									"vein-to-vein" supply chain requires harvesting, modifying, and
+									re-infusing patient cells within tight window constraints at
+									ultra-low cryogenic temperatures.
+								</p>
+							</div>
+							<div class="topic-why">
+								<strong>Why Include It:</strong>
+								<p>
+									A single failure in cold-chain logistics or chain-of-custody
+									tracking destroys the therapeutic batch, wastes hundreds of
+									thousands of dollars, and directly jeopardizes patient lives.
+								</p>
+							</div>
+						</article>
+					</div>
+					<div class="col-lg-6" id="topic-09">
+						<article class="topic-card">
+							<div class="topic-top">
+								<span class="topic-number">09</span
+								><span class="topic-icon"
+									><i class="fa-solid fa-people-arrows-left-right"></i
+								></span>
+							</div>
+							<h3>Academic-Industry Ecosystem Collaboration</h3>
+							<ul>
+								<li>
+									Co-Op Research Centres (CRCs): Establishing formal
+									public-private partnerships between research universities,
+									hospitals, and biotech enterprises.
+								</li>
+								<li>
+									Shared Infrastructure Models: Utilizing incubators,
+									biofoundries, and core facilities to reduce capital expenditure
+									for early-stage spin-offs.
+								</li>
+								<li>
+									Talent Pipelines & Cross-Disciplinary Training: Bridging the gap
+									between academic molecular biologists and commercial bioprocess
+									engineers/executives.
+								</li>
+								<li>
+									Proof-of-Concept & Accelerator Funds: Managing institutional
+									venture funds designed to bridge the "Valley of Death" between
+									paper publication and startup formation.
+								</li>
+								<li>
+									Consortium-Driven Precompetitive Research: Collaborating across
+									competing biotech firms to standardize vector characterization
+									and safety benchmarks.
+								</li>
+							</ul>
+							<div class="topic-proof">
+								<strong>The Proof:</strong>
+								<p>
+									Regions with dedicated life-science hubs—such as Boston's
+									Kendall Square or Melbourne's Biomedical Precinct—generate up to
+									4x more commercial biotech spin-offs per research dollar than
+									isolated institutions.
+								</p>
+							</div>
+							<div class="topic-why">
+								<strong>Why Include It:</strong>
+								<p>
+									High capital costs make it impossible for early startups to buy
+									their own equipment. Shared incubators, biofoundries, and
+									public-private partnerships allow startups to bridge the "Valley
+									of Death".
+								</p>
+							</div>
+						</article>
+					</div>
+					<div class="col-lg-6" id="topic-10">
+						<article class="topic-card">
+							<div class="topic-top">
+								<span class="topic-number">10</span
+								><span class="topic-icon"
+									><i class="fa-solid fa-heart-pulse"></i
+								></span>
+							</div>
+							<h3>Indication Expansion Beyond Monogenic Rare Diseases</h3>
+							<ul>
+								<li>
+									Gene Therapy for Common Cardiovascular Diseases: Targeting lipid
+									metabolism and cardiac tissue regeneration in mass-market
+									populations.
+								</li>
+								<li>
+									Oncology & Gene-Edited Immuno-Therapeutics: Developing
+									next-generation CAR-T, CAR-NK, and TCR therapies for solid
+									tumors.
+								</li>
+								<li>
+									Neurodegenerative Target Commercialization: Crossing the
+									blood-brain barrier to treat Parkinson's, Alzheimer's, and ALS
+									via viral and non-viral delivery.
+								</li>
+								<li>
+									Metabolic & Age-Related Gene Targets: Commercializing therapies
+									aimed at metabolic disorders, muscle wasting, and cellular
+									senescence.
+								</li>
+								<li>
+									Polygenic Risk Score Application: Moving from single-gene
+									defects to multi-gene risk mitigation in preventative health
+									markets.
+								</li>
+							</ul>
+							<div class="topic-proof">
+								<strong>The Proof:</strong>
+								<p>
+									While early gene therapies targeted ultra-rare monogenic
+									diseases affecting small patient populations, the largest growth
+									opportunities lie in polygenic, common conditions like heart
+									disease, oncology, and neurodegeneration.
+								</p>
+							</div>
+							<div class="topic-why">
+								<strong>Why Include It:</strong>
+								<p>
+									Moving beyond niche markets into broad clinical applications is
+									what transforms boutique biotechs into multi-billion-dollar
+									enterprise leaders.
+								</p>
+							</div>
+						</article>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section class="cta-band">
+			<div class="container">
+				<div class="row align-items-center g-4">
+					<div class="col-md">
+						<h2>GeneX & CellX Summit 2027</h2>
+						<p>Connecting Academic Discovery with Commercial Application</p>
+					</div>
+					<div class="col-md-auto">
+						<a class="btn-gx" href="registration_form.html"
+							>Register Now <i class="fa-solid fa-arrow-right"></i
+						></a>
+					</div>
+				</div>
+			</div>
+		</section>
+		<footer class="genex-footer">
+			<div class="container">
+				<div class="row gy-5">
+					<!-- COLUMN 1: COMPANY INFORMATION -->
+					<div class="col-lg-4 col-md-6">
+						<div class="footer-brand">
+							<!-- Company Logo -->
+							<a href="https://www.scientificprism.com/" class="footer-logo">
+								<img
+									src="assets/prism_logo_footer.png"
+									alt="Prism"
+									class="img-fluid"
+								/>
+							</a>
+
+							<!-- <h4 class="footer-company-name">
+                        GeneX & CellX Summit 2027
+                    </h4> -->
+
+							<p class="footer-description">
+								PRISM takes pride to connect the empirical and systematic minds of
+								both the budding researchers and the experience scientists help
+								promote change in the world for a better human welfare.
+							</p>
+
+							<ul class="footer-contact-list">
+								<li>
+									<i class="fa-solid fa-location-dot"></i>
+									<span> 302/480 Collins Street, Melbourne, VIC 3000 </span>
+								</li>
+
+								<li>
+									<i class="fa-solid fa-phone"></i>
+									<a href="tel:+61 416 000 202"> +61 416 000 202 </a>
+								</li>
+
+								<li>
+									<i class="fa-solid fa-envelope"></i>
+									<a href="mailto:writeus@scientificprism.com">
+										writeus@scientificprism.com
+									</a>
+								</li>
+							</ul>
+
+							<!-- Social Links -->
+							<div class="footer-social-links">
+								<a
+									href="https://www.linkedin.com/company/genex-commercialization-summit-2027/posts/?viewAsMember=true"
+									aria-label="LinkedIn"
+								>
+									<i class="fa-brands fa-linkedin-in"></i>
+								</a>
+
+								<!-- <a href="#" aria-label="Facebook">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="#" aria-label="X">
+                  <i class="fa-brands fa-x-twitter"></i>
+                </a>
+
+                <a href="#" aria-label="Instagram">
+                  <i class="fa-brands fa-instagram"></i>
+                </a> -->
+							</div>
+						</div>
+					</div>
+
+					<!-- COLUMN 2: QUICK LINKS -->
+					<div class="col-lg-2 col-md-6">
+						<div class="footer-column">
+							<h5 class="footer-heading">Quick Links</h5>
+
+							<ul class="footer-links">
+								<li><a href="index.html">Home</a></li>
+								<li><a href="about.html">About GeneX</a></li>
+								<li><a href="key-topics.html">Key Topics</a></li>
+								<li><a href="program.html">Conference Program</a></li>
+								<li><a href="chair.html">Conference Chair</a></li>
+								<li><a href="registration_form.html">Registration</a></li>
+								<li><a href="contact.html">Contact Us</a></li>
+							</ul>
+						</div>
+					</div>
+
+					<!-- COLUMN 3: CONFERENCE INFORMATION -->
+					<div class="col-lg-3 col-md-6">
+						<div class="footer-column">
+							<h5 class="footer-heading">Conference Information</h5>
+
+							<ul class="footer-links">
+								<li>
+									<a href="registration_form.html"> Registration &amp; Passes </a>
+								</li>
+
+								<li>
+									<a href="abstract-submission.html"> Abstract Submission </a>
+								</li>
+
+								<li>
+									<a href="sponsors.html"> Sponsorship &amp; Exhibition </a>
+								</li>
+
+								<li>
+									<a href="venue.html"> Venue &amp; Accommodation </a>
+								</li>
+
+								<li>
+									<a href="contact.html"> General Enquiries </a>
+								</li>
+							</ul>
+
+							<div class="footer-event-info">
+								<div class="footer-event-icon">
+									<i class="fa-regular fa-calendar-days"></i>
+								</div>
+
+								<div>
+									<span>Conference Dates</span>
+									<strong>September 20–22, 2027</strong>
+								</div>
+							</div>
+
+							<div class="footer-event-info">
+								<div class="footer-event-icon">
+									<i class="fa-solid fa-location-dot"></i>
+								</div>
+
+								<div>
+									<span>Conference Location</span>
+									<strong>Melbourne, Australia</strong>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<!-- COLUMN 4: NEWSLETTER -->
+					<div class="col-lg-3 col-md-6">
+						<div class="footer-column">
+							<h5 class="footer-heading">Stay Connected</h5>
+
+							<p class="footer-newsletter-text">
+								Stay informed about conference announcements, registration
+								deadlines, speakers, and program updates.
+							</p>
+
+							<form
+								class="footer-newsletter-form"
+								action="newsletter.php"
+								method="post"
+							>
+								<label for="footer-newsletter-email" class="visually-hidden">
+									Email address
+								</label>
+
+								<div class="footer-input-group">
+									<input
+										type="email"
+										id="footer-newsletter-email"
+										name="email"
+										placeholder="Enter your email address"
+										autocomplete="email"
+										required
+									/>
+
+									<button type="submit" aria-label="Subscribe to newsletter">
+										<i class="fa-solid fa-arrow-right"></i>
+									</button>
+								</div>
+
+								<div class="footer-privacy-note">
+									<i class="fa-solid fa-shield-halved"></i>
+									Your email will be handled responsibly.
+								</div>
+							</form>
+
+							<div class="footer-sponsor-contact">
+								<span>Sponsorship Enquiries</span>
+								<a href="mailto:sponsors@genexsummit.com.au">
+									sponsors@genexsummit.com.au
+								</a>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- FOOTER BOTTOM -->
+				<div class="footer-bottom">
+					<div class="row align-items-center gy-3">
+						<div class="col-md-6">
+							<p class="footer-copyright">
+								&copy; 2027 GeneX & CellX Summit. All rights reserved.
+							</p>
+						</div>
+
+						<div class="col-md-6">
+							<div class="footer-bottom-links">
+								<a href="privacy-policy.html">Privacy Policy</a>
+								<a href="terms.html">Terms &amp; Conditions</a>
+								<a href="#top" class="footer-back-top">
+									Back to Top <i class="fa-solid fa-arrow-up"></i>
+								</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+	</body>
+</html>

@@ -1,0 +1,2242 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<title>Program Schedule | GeneX CellX Summit 2027</title>
+		<meta
+			name="description"
+			content="Explore the three-day program for the GeneX CellX Summit 2027, September 20–22 in Melbourne, Australia."
+		/>
+
+		<!-- Bootstrap 5 -->
+		<link
+			href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+			rel="stylesheet"
+		/>
+
+		<!-- Font Awesome 6 -->
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+		/>
+
+		<link rel="stylesheet" href="./assets/css/style.css" />
+
+		<style>
+			:root {
+				--gx-navy: #071526;
+				--gx-navy-light: #102941;
+				--gx-blue: #087ea4;
+				--gx-cyan: #35d5df;
+				--gx-cyan-light: #e8fbfc;
+				--gx-text: #172a3d;
+				--gx-muted: #66788a;
+				--gx-border: #e4ebf1;
+				--gx-bg: #f5f8fb;
+				--gx-white: #ffffff;
+			}
+
+			:root {
+				--navy: #062650;
+				--blue: #075dc5;
+				--cyan: #19c6ed;
+				--ink: #15375f;
+				--pale: #eff8ff;
+				--line: #dceaf7;
+			}
+
+			* {
+				box-sizing: border-box;
+			}
+
+			html {
+				scroll-behavior: smooth;
+				scroll-padding-top: 100px;
+			}
+
+			body {
+				margin: 0;
+				color: var(--gx-text);
+				background: var(--gx-bg);
+				font-family: 'DM Sans', sans-serif;
+				line-height: 1.7;
+			}
+
+			h1,
+			h2,
+			h3,
+			h4,
+			h5 {
+				font-family: 'Manrope', sans-serif;
+				font-weight: 800;
+			}
+
+			a {
+				text-decoration: none;
+			}
+
+			/* NAVBAR */
+
+			.navbar {
+				padding: 13px 0;
+				background: #fff;
+				box-shadow: 0 5px 25px rgba(5, 28, 56, 0.07);
+			}
+			.brand {
+				display: flex;
+				/* width: 50px; */
+				align-items: center;
+				gap: 10px;
+				color: var(--navy);
+				font-weight: 850;
+				font-size: 1.35rem;
+				text-decoration: none;
+				line-height: 1.05;
+			}
+			.brand-icon {
+				display: grid;
+				place-items: center;
+				width: 43px;
+				height: 43px;
+				color: #fff;
+				background: linear-gradient(135deg, var(--blue), var(--cyan));
+				border-radius: 13px;
+			}
+			.brand small {
+				display: block;
+				font-size: 0.61rem;
+				letter-spacing: 0.65px;
+				margin-top: 5px;
+			}
+			.navbar .nav-link {
+				font-size: 0.9rem;
+				font-weight: 650;
+				color: #25425f;
+				padding: 10px 12px !important;
+			}
+			.navbar .nav-link:hover,
+			.navbar .nav-link.active {
+				color: var(--blue);
+			}
+			.btn-gx {
+				display: inline-flex;
+				align-items: center;
+				justify-content: center;
+				gap: 10px;
+				padding: 12px 22px;
+				border-radius: 50px;
+				background: var(--blue);
+				border: 1px solid var(--blue);
+				color: #fff;
+				text-decoration: none;
+				font-weight: 750;
+				transition: 0.25s;
+			}
+			.btn-gx:hover {
+				background: #0563c5;
+				color: #fff;
+				transform: translateY(-2px);
+			}
+
+			.gx-brand-icon {
+				display: inline-flex;
+				align-items: center;
+				justify-content: center;
+				width: 42px;
+				height: 42px;
+				border-radius: 12px;
+				color: var(--gx-navy);
+				background: var(--gx-cyan);
+				font-size: 21px;
+			}
+
+			.navbar-toggler {
+				border: 1px solid rgba(255, 255, 255, 0.3);
+			}
+
+			.navbar-toggler:focus {
+				box-shadow: 0 0 0 3px rgba(53, 213, 223, 0.2);
+			}
+
+			.navbar-toggler-icon {
+				filter: invert(1);
+			}
+
+			/* HERO */
+
+			.gx-hero {
+				position: relative;
+				overflow: hidden;
+				padding: 105px 0 100px;
+				color: #fff;
+				background:
+					radial-gradient(circle at 85% 15%, rgba(53, 213, 223, 0.17), transparent 30%),
+					radial-gradient(circle at 5% 100%, rgba(8, 126, 164, 0.25), transparent 32%),
+					linear-gradient(125deg, #061321 0%, #0a2138 55%, #10384b 100%);
+			}
+
+			.gx-hero::before {
+				position: absolute;
+				top: -170px;
+				right: -120px;
+				width: 500px;
+				height: 500px;
+				border: 1px solid rgba(53, 213, 223, 0.12);
+				border-radius: 50%;
+				content: '';
+			}
+
+			.gx-hero::after {
+				position: absolute;
+				top: -100px;
+				right: -50px;
+				width: 360px;
+				height: 360px;
+				border: 1px solid rgba(53, 213, 223, 0.12);
+				border-radius: 50%;
+				content: '';
+			}
+
+			.gx-hero .container {
+				position: relative;
+				z-index: 1;
+			}
+
+			.gx-eyebrow {
+				display: inline-flex;
+				align-items: center;
+				gap: 9px;
+				padding: 8px 13px;
+				border: 1px solid rgba(53, 213, 223, 0.32);
+				border-radius: 50px;
+				color: var(--gx-cyan);
+				background: rgba(53, 213, 223, 0.07);
+				font-size: 11px;
+				font-weight: 800;
+				letter-spacing: 1.7px;
+				text-transform: uppercase;
+			}
+
+			.gx-eyebrow-dot {
+				width: 7px;
+				height: 7px;
+				border-radius: 50%;
+				background: var(--gx-cyan);
+				box-shadow: 0 0 12px rgba(53, 213, 223, 0.8);
+			}
+
+			.gx-hero h1 {
+				max-width: 850px;
+				margin: 25px 0 22px;
+				font-size: clamp(36px, 5.2vw, 64px);
+				line-height: 1.12;
+				letter-spacing: -2.3px;
+			}
+
+			.gx-hero h1 span {
+				color: var(--gx-cyan);
+			}
+
+			.gx-hero-description {
+				max-width: 690px;
+				color: #c0cfdd;
+				font-size: 17px;
+				line-height: 1.85;
+			}
+
+			.gx-hero-meta {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 12px 25px;
+				margin-top: 30px;
+			}
+
+			.gx-hero-meta-item {
+				display: flex;
+				align-items: center;
+				gap: 10px;
+				color: #e3edf4;
+				font-size: 14px;
+				font-weight: 600;
+			}
+
+			.gx-hero-meta-item i {
+				color: var(--gx-cyan);
+				font-size: 16px;
+			}
+
+			.gx-hero-buttons {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 12px;
+				margin-top: 35px;
+			}
+
+			.gx-btn-primary {
+				display: inline-flex;
+				align-items: center;
+				justify-content: center;
+				gap: 10px;
+				padding: 14px 22px;
+				border: 1px solid var(--gx-cyan);
+				border-radius: 8px;
+				color: var(--gx-navy);
+				background: var(--gx-cyan);
+				font-size: 14px;
+				font-weight: 800;
+				transition: 0.25s ease;
+			}
+
+			.gx-btn-primary:hover {
+				color: var(--gx-navy);
+				background: #78edf0;
+				border-color: #78edf0;
+				transform: translateY(-2px);
+			}
+
+			.gx-btn-outline {
+				display: inline-flex;
+				align-items: center;
+				justify-content: center;
+				gap: 10px;
+				padding: 14px 22px;
+				border: 1px solid rgba(255, 255, 255, 0.28);
+				border-radius: 8px;
+				color: #fff;
+				font-size: 14px;
+				font-weight: 700;
+				transition: 0.25s ease;
+			}
+
+			.gx-btn-outline:hover {
+				color: var(--gx-cyan);
+				border-color: var(--gx-cyan);
+				background: rgba(53, 213, 223, 0.06);
+			}
+
+			/* QUICK OVERVIEW */
+
+			.gx-overview-wrap {
+				position: relative;
+				z-index: 2;
+				margin-top: -38px;
+			}
+
+			.gx-overview {
+				display: grid;
+				grid-template-columns: repeat(3, 1fr);
+				overflow: hidden;
+				border: 1px solid var(--gx-border);
+				border-radius: 16px;
+				background: #fff;
+				box-shadow: 0 20px 55px rgba(11, 36, 57, 0.07);
+			}
+
+			.gx-overview-item {
+				display: flex;
+				align-items: center;
+				gap: 17px;
+				padding: 27px 30px;
+			}
+
+			.gx-overview-item + .gx-overview-item {
+				border-left: 1px solid var(--gx-border);
+			}
+
+			.gx-overview-icon {
+				display: flex;
+				flex-shrink: 0;
+				align-items: center;
+				justify-content: center;
+				width: 49px;
+				height: 49px;
+				border-radius: 13px;
+				color: #087b98;
+				background: var(--gx-cyan-light);
+				font-size: 19px;
+			}
+
+			.gx-overview-item small {
+				display: block;
+				margin-bottom: 3px;
+				color: var(--gx-muted);
+				font-size: 11px;
+				font-weight: 700;
+				letter-spacing: 1px;
+				text-transform: uppercase;
+			}
+
+			.gx-overview-item strong {
+				display: block;
+				color: var(--gx-navy);
+				font-family: 'Manrope', sans-serif;
+				font-size: 14px;
+				font-weight: 800;
+				line-height: 1.5;
+			}
+
+			/* GENERAL SECTION */
+
+			.gx-program-section {
+				padding: 90px 0;
+			}
+
+			.gx-section-heading {
+				max-width: 740px;
+				margin: 0 auto 38px;
+				text-align: center;
+			}
+
+			.gx-section-label {
+				display: inline-block;
+				margin-bottom: 13px;
+				color: var(--gx-blue);
+				font-size: 11px;
+				font-weight: 800;
+				letter-spacing: 2px;
+				text-transform: uppercase;
+			}
+
+			.gx-section-heading h2 {
+				margin-bottom: 15px;
+				color: var(--gx-navy);
+				font-size: clamp(29px, 3.5vw, 43px);
+				letter-spacing: -1.5px;
+			}
+
+			.gx-section-heading p {
+				margin: 0;
+				color: var(--gx-muted);
+				font-size: 15px;
+			}
+
+			/* DAY NAVIGATION */
+
+			.gx-day-nav-wrap {
+				position: sticky;
+				top: 68px;
+				z-index: 10;
+				padding: 13px 0;
+				border-top: 1px solid var(--gx-border);
+				border-bottom: 1px solid var(--gx-border);
+				background: rgba(255, 255, 255, 0.95);
+				backdrop-filter: blur(12px);
+			}
+
+			.gx-day-nav {
+				display: flex;
+				justify-content: center;
+				flex-wrap: wrap;
+				gap: 10px;
+			}
+
+			.gx-day-nav a {
+				display: inline-flex;
+				align-items: center;
+				justify-content: center;
+				gap: 9px;
+				padding: 10px 19px;
+				border: 1px solid var(--gx-border);
+				border-radius: 8px;
+				color: #4b6073;
+				background: #fff;
+				font-size: 13px;
+				font-weight: 800;
+				transition: 0.25s ease;
+			}
+
+			.gx-day-nav a span {
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				width: 25px;
+				height: 25px;
+				border-radius: 6px;
+				color: var(--gx-blue);
+				background: #e8f5fa;
+				font-size: 11px;
+			}
+
+			.gx-day-nav a:hover,
+			.gx-day-nav a.active {
+				color: var(--gx-navy);
+				border-color: var(--gx-cyan);
+				background: #effdfe;
+			}
+
+			/* DAY BLOCK */
+
+			.gx-day-block {
+				margin-bottom: 50px;
+				scroll-margin-top: 140px;
+			}
+
+			.gx-day-heading {
+				display: flex;
+				align-items: flex-start;
+				gap: 20px;
+				margin-bottom: 25px;
+				padding: 28px;
+				border: 1px solid #dce9f1;
+				border-radius: 14px;
+				background: linear-gradient(110deg, #fff 0%, #f0fbfd 100%);
+			}
+
+			.gx-day-number {
+				display: flex;
+				flex-shrink: 0;
+				align-items: center;
+				justify-content: center;
+				width: 58px;
+				height: 58px;
+				border-radius: 14px;
+				color: var(--gx-navy);
+				background: var(--gx-cyan);
+				font-family: 'Manrope', sans-serif;
+				font-size: 22px;
+				font-weight: 800;
+			}
+
+			.gx-day-heading h3 {
+				margin: 0 0 6px;
+				color: var(--gx-navy);
+				font-size: clamp(20px, 2.5vw, 26px);
+			}
+
+			.gx-day-date {
+				margin-bottom: 7px;
+				color: var(--gx-blue);
+				font-size: 12px;
+				font-weight: 800;
+				letter-spacing: 0.6px;
+				text-transform: uppercase;
+			}
+
+			.gx-day-focus {
+				margin: 0;
+				color: var(--gx-muted);
+				font-size: 14px;
+			}
+
+			/* SCHEDULE TIMELINE */
+
+			.gx-timeline {
+				position: relative;
+				padding-left: 34px;
+			}
+
+			.gx-timeline::before {
+				position: absolute;
+				top: 13px;
+				bottom: 14px;
+				left: 10px;
+				width: 2px;
+				background: #dce9ef;
+				content: '';
+			}
+
+			.gx-session {
+				position: relative;
+				margin-bottom: 15px;
+				padding: 22px 25px;
+				border: 1px solid var(--gx-border);
+				border-radius: 12px;
+				background: #fff;
+				box-shadow: 0 5px 20px rgba(18, 47, 70, 0.025);
+				transition:
+					border-color 0.25s ease,
+					box-shadow 0.25s ease,
+					transform 0.25s ease;
+			}
+
+			.gx-session::before {
+				position: absolute;
+				top: 27px;
+				left: -30px;
+				width: 12px;
+				height: 12px;
+				border: 3px solid var(--gx-bg);
+				border-radius: 50%;
+				background: var(--gx-blue);
+				box-shadow: 0 0 0 2px #cceef1;
+				content: '';
+			}
+
+			.gx-session:hover {
+				border-color: #b8e7ec;
+				box-shadow: 0 12px 28px rgba(18, 47, 70, 0.06);
+				transform: translateY(-2px);
+			}
+
+			.gx-session-inner {
+				display: grid;
+				grid-template-columns: 190px minmax(0, 1fr);
+				gap: 22px;
+				align-items: start;
+			}
+
+			.gx-session-time {
+				display: flex;
+				align-items: flex-start;
+				gap: 10px;
+				padding-top: 2px;
+				color: #37546a;
+				font-size: 12px;
+				font-weight: 800;
+				line-height: 1.7;
+			}
+
+			.gx-session-time i {
+				margin-top: 4px;
+				color: var(--gx-blue);
+				font-size: 14px;
+			}
+
+			.gx-session-content h4 {
+				margin: 0 0 10px;
+				color: var(--gx-navy);
+				font-size: 16px;
+				line-height: 1.65;
+			}
+
+			.gx-session-content h4 strong {
+				font-weight: 800;
+			}
+
+			.gx-session-tag {
+				display: inline-flex;
+				align-items: center;
+				gap: 6px;
+				margin-bottom: 11px;
+				padding: 5px 9px;
+				border-radius: 5px;
+				color: #087b98;
+				background: #e8f9fb;
+				font-size: 10px;
+				font-weight: 800;
+				letter-spacing: 0.7px;
+				text-transform: uppercase;
+			}
+
+			.gx-session-tag i {
+				font-size: 10px;
+			}
+
+			.gx-session-description {
+				margin: 0;
+				color: var(--gx-muted);
+				font-size: 13px;
+			}
+
+			/* SESSION TYPES */
+
+			.gx-session.keynote {
+				border-left: 4px solid #1687a5;
+			}
+
+			.gx-session.panel {
+				border-left: 4px solid #7765cf;
+			}
+
+			.gx-session.break {
+				border-left: 4px solid #35b78b;
+				background: #f8fdfb;
+			}
+
+			.gx-session.break::before {
+				background: #35b78b;
+			}
+
+			.gx-session.workshop {
+				border-left: 4px solid #d18b27;
+			}
+
+			.gx-session.workshop::before {
+				background: #d18b27;
+			}
+
+			.gx-session.networking {
+				border-left: 4px solid #dc6b91;
+				background: #fffafd;
+			}
+
+			.gx-session.networking::before {
+				background: #dc6b91;
+			}
+
+			.gx-session.pitch {
+				border-left: 4px solid var(--gx-cyan);
+				background: linear-gradient(110deg, #f0fcfd, #fff);
+			}
+
+			.gx-session.pitch::before {
+				background: #0b9aab;
+			}
+
+			.gx-session.gala {
+				border-left: 4px solid #b89a4e;
+				background: linear-gradient(110deg, #fffdf5, #fff);
+			}
+
+			.gx-session.gala::before {
+				background: #b89a4e;
+			}
+
+			.gx-tag-purple {
+				color: #6955b9;
+				background: #f1edff;
+			}
+
+			.gx-tag-green {
+				color: #21865f;
+				background: #e7f8f0;
+			}
+
+			.gx-tag-orange {
+				color: #a96b14;
+				background: #fff3dc;
+			}
+
+			.gx-tag-pink {
+				color: #ba4f76;
+				background: #fff0f5;
+			}
+
+			.gx-tag-gold {
+				color: #94752c;
+				background: #fff7dd;
+			}
+
+			/* BREAKOUT SESSIONS */
+
+			.gx-breakout-grid {
+				display: grid;
+				grid-template-columns: repeat(2, minmax(0, 1fr));
+				gap: 13px;
+				margin-top: 12px;
+			}
+
+			.gx-breakout-card {
+				padding: 17px;
+				border: 1px solid #e0eaf0;
+				border-radius: 9px;
+				background: #f8fbfd;
+			}
+
+			.gx-breakout-card span {
+				display: inline-block;
+				margin-bottom: 8px;
+				color: var(--gx-blue);
+				font-size: 10px;
+				font-weight: 800;
+				letter-spacing: 1px;
+				text-transform: uppercase;
+			}
+
+			.gx-breakout-card h5 {
+				margin: 0;
+				color: #233d52;
+				font-size: 13px;
+				line-height: 1.7;
+			}
+
+			/* CLOSING CTA */
+
+			.gx-cta-section {
+				padding: 0 0 90px;
+			}
+
+			.gx-cta {
+				position: relative;
+				overflow: hidden;
+				padding: 55px 50px;
+				border-radius: 18px;
+				color: #fff;
+				background:
+					radial-gradient(circle at 90% 10%, rgba(53, 213, 223, 0.2), transparent 30%),
+					linear-gradient(120deg, #071526, #10374b);
+			}
+
+			.gx-cta::after {
+				position: absolute;
+				right: -65px;
+				bottom: -160px;
+				width: 350px;
+				height: 350px;
+				border: 1px solid rgba(53, 213, 223, 0.2);
+				border-radius: 50%;
+				content: '';
+			}
+
+			.gx-cta .row {
+				position: relative;
+				z-index: 1;
+			}
+
+			.gx-cta h2 {
+				max-width: 650px;
+				margin-bottom: 13px;
+				font-size: clamp(27px, 3.5vw, 38px);
+				letter-spacing: -1px;
+			}
+
+			.gx-cta p {
+				max-width: 650px;
+				margin: 0;
+				color: #c2d1de;
+				font-size: 14px;
+			}
+
+			/* FOOTER */
+
+			.gx-footer {
+				padding: 36px 0;
+				color: #b7c6d3;
+				background: #06111e;
+			}
+
+			.gx-footer-brand {
+				color: #fff;
+				font-family: 'Manrope', sans-serif;
+				font-size: 22px;
+				font-weight: 800;
+			}
+
+			.gx-footer-brand span {
+				color: var(--gx-cyan);
+			}
+
+			.gx-footer p {
+				margin: 7px 0 0;
+				font-size: 12px;
+			}
+
+			.gx-footer-links {
+				display: flex;
+				flex-wrap: wrap;
+				justify-content: flex-end;
+				gap: 18px;
+			}
+
+			.gx-footer-links a {
+				color: #b7c6d3;
+				font-size: 12px;
+				transition: color 0.2s ease;
+			}
+
+			.gx-footer-links a:hover {
+				color: var(--gx-cyan);
+			}
+
+			/* RESPONSIVE */
+
+			@media (max-width: 991.98px) {
+				.gx-hero {
+					padding: 80px 0 85px;
+				}
+
+				.gx-overview-item {
+					padding: 23px 18px;
+					gap: 12px;
+				}
+
+				.gx-overview-icon {
+					width: 42px;
+					height: 42px;
+				}
+
+				.gx-session-inner {
+					grid-template-columns: 155px minmax(0, 1fr);
+					gap: 15px;
+				}
+
+				.gx-day-nav-wrap {
+					top: 66px;
+				}
+
+				.gx-navbar .navbar-collapse {
+					padding-top: 15px;
+				}
+
+				.gx-nav-cta {
+					margin-top: 8px;
+				}
+			}
+
+			@media (max-width: 767.98px) {
+				.gx-hero {
+					padding: 68px 0 72px;
+				}
+
+				.gx-hero h1 {
+					letter-spacing: -1.5px;
+				}
+
+				.gx-hero-description {
+					font-size: 15px;
+				}
+
+				.gx-overview-wrap {
+					margin-top: -25px;
+				}
+
+				.gx-overview {
+					grid-template-columns: 1fr;
+				}
+
+				.gx-overview-item {
+					padding: 17px 20px;
+				}
+
+				.gx-overview-item + .gx-overview-item {
+					border-top: 1px solid var(--gx-border);
+					border-left: 0;
+				}
+
+				.gx-program-section {
+					padding: 65px 0;
+				}
+
+				.gx-day-nav-wrap {
+					top: 65px;
+					padding: 10px 0;
+				}
+
+				.gx-day-nav {
+					gap: 7px;
+				}
+
+				.gx-day-nav a {
+					padding: 8px 11px;
+					font-size: 11px;
+				}
+
+				.gx-day-nav a span {
+					width: 22px;
+					height: 22px;
+				}
+
+				.gx-day-heading {
+					padding: 20px;
+					gap: 14px;
+				}
+
+				.gx-day-number {
+					width: 45px;
+					height: 45px;
+					border-radius: 11px;
+					font-size: 18px;
+				}
+
+				.gx-timeline {
+					padding-left: 25px;
+				}
+
+				.gx-timeline::before {
+					left: 5px;
+				}
+
+				.gx-session {
+					padding: 19px;
+				}
+
+				.gx-session::before {
+					left: -26px;
+					width: 11px;
+					height: 11px;
+				}
+
+				.gx-session-inner {
+					grid-template-columns: 1fr;
+					gap: 9px;
+				}
+
+				.gx-session-time {
+					font-size: 12px;
+				}
+
+				.gx-session-content h4 {
+					font-size: 15px;
+				}
+
+				.gx-breakout-grid {
+					grid-template-columns: 1fr;
+				}
+
+				.gx-cta-section {
+					padding-bottom: 65px;
+				}
+
+				.gx-cta {
+					padding: 38px 25px;
+				}
+
+				.gx-footer-links {
+					justify-content: flex-start;
+					margin-top: 22px;
+				}
+			}
+
+			@media (max-width: 400px) {
+				.gx-brand {
+					font-size: 21px;
+				}
+
+				.gx-brand-icon {
+					width: 37px;
+					height: 37px;
+				}
+
+				.gx-hero-buttons a {
+					width: 100%;
+				}
+
+				.gx-day-nav a {
+					gap: 5px;
+					padding: 7px 8px;
+				}
+
+				.gx-day-heading {
+					align-items: flex-start;
+					padding: 16px;
+				}
+			}
+
+			@media (prefers-reduced-motion: reduce) {
+				html {
+					scroll-behavior: auto;
+				}
+
+				*,
+				*::before,
+				*::after {
+					animation-duration: 0.01ms !important;
+					animation-iteration-count: 1 !important;
+					transition-duration: 0.01ms !important;
+				}
+			}
+
+			.navbar-brand {
+				font-weight: 850;
+				color: var(--navy);
+				letter-spacing: -0.5px;
+			}
+
+			.navbar {
+				background: #fff;
+				box-shadow: 0 5px 24px #082d5710;
+			}
+			.navbar-brand {
+				font-weight: 850;
+				color: var(--navy);
+				letter-spacing: -0.5px;
+			}
+			.brand-mark {
+				display: inline-grid;
+				place-items: center;
+				width: 40px;
+				height: 40px;
+				border-radius: 12px;
+				background: linear-gradient(135deg, var(--blue), var(--cyan));
+				color: #fff;
+				margin-right: 0.5rem;
+			}
+			.nav-link {
+				font-weight: 650;
+				color: #274562 !important;
+				font-size: 0.94rem;
+			}
+			.nav-link:hover {
+				color: var(--blue) !important;
+			}
+
+			.nav-link:hover,
+			.nav-link.active {
+				color: var(--blue) !important;
+			}
+			.btn-primary {
+				background: var(--blue);
+				border-color: var(--blue);
+				border-radius: 999px;
+				padding: 0.8rem 1.35rem;
+				font-weight: 700;
+			}
+			.btn-outline-light {
+				border-radius: 999px;
+				padding: 0.8rem 1.35rem;
+				font-weight: 700;
+			}
+		</style>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			rel="stylesheet"
+			href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&display=swap"
+		/>
+		<link rel="stylesheet" href="./assets/css/premium.css" />
+		<script defer src="./assets/vendor/gsap.min.js"></script>
+		<script defer src="./assets/vendor/scrolltrigger.min.js"></script>
+		<script defer src="./assets/js/premium.js"></script>
+		<link rel="stylesheet" href="./assets/css/dark.css" />
+		<script defer src="./assets/vendor/particles.min.js"></script>
+		<script defer src="./assets/js/atmosphere.js"></script>
+	</head>
+
+	<body>
+		<!-- ========================= NAVBAR ========================= -->
+
+		<nav class="navbar navbar-expand-lg sticky-top">
+			<div class="container">
+				<a class="brand" href="index.html" aria-label="GeneX home">
+					<span class="brand-icon"><i class="fa-solid fa-dna"></i></span
+					><span>GeneX<small>CellX SUMMIT 2027</small> </span>
+					<!-- <span>  <img src="assets/prism_logo_dark.png" alt="" srcset="" style="width: 579%;"> </span>   -->
+				</a>
+				<button
+					class="navbar-toggler"
+					type="button"
+					data-bs-toggle="collapse"
+					data-bs-target="#mainNav"
+					aria-controls="mainNav"
+					aria-expanded="false"
+					aria-label="Toggle navigation"
+				>
+					<span class="navbar-toggler-icon"></span>
+				</button>
+				<div class="collapse navbar-collapse" id="mainNav">
+					<ul class="navbar-nav ms-auto align-items-lg-center">
+						<li class="nav-item">
+							<a class="nav-link" href="index.html">Home</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="about.html">About</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="chair.html">Chair</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="key-topics.html">Key Topics</a>
+						</li>
+
+						<li class="nav-item">
+							<a class="nav-link" href="abstract-submission.html"
+								>Abstract Submission</a
+							>
+						</li>
+
+						<li class="nav-item">
+							<a class="nav-link" href="program.html" aria-current="page">Program</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="sponsors.html">Sponsors</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="venue.html">Venue</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="contact.html">Contact</a>
+						</li>
+						<li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+							<a class="btn-gx" href="registration_form.html"
+								>Register Now <i class="fa-solid fa-arrow-right"></i
+							></a>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</nav>
+
+		<!-- ========================= HERO ========================= -->
+
+		<header class="gx-hero">
+			<div class="container">
+				<span class="gx-eyebrow">
+					<span class="gx-eyebrow-dot"></span>
+					Program Schedule
+				</span>
+
+				<h1>Three Days of <span>Commercialization Insights</span></h1>
+
+				<p class="gx-hero-description">
+					Explore the complete three-day program bringing together researchers, technology
+					transfer professionals, biotechnology innovators, investors, and industry
+					leaders to advance the commercialization of genetic medicines.
+				</p>
+
+				<div class="gx-hero-meta">
+					<div class="gx-hero-meta-item">
+						<i class="fa-regular fa-calendar-days"></i>
+						September 20–22, 2027
+					</div>
+
+					<div class="gx-hero-meta-item">
+						<i class="fa-solid fa-location-dot"></i>
+						Melbourne, Australia
+					</div>
+
+					<div class="gx-hero-meta-item">
+						<i class="fa-solid fa-clock"></i>
+						Three-Day Program
+					</div>
+				</div>
+
+				<div class="gx-hero-buttons">
+					<a href="#program" class="gx-btn-primary">
+						Explore the Program
+						<i class="fa-solid fa-arrow-down"></i>
+					</a>
+
+					<a href="registration_form.html" class="gx-btn-outline">
+						<i class="fa-solid fa-ticket"></i>
+						Register for GeneX
+					</a>
+				</div>
+			</div>
+		</header>
+
+		<!-- ========================= OVERVIEW ========================= -->
+
+		<div class="container gx-overview-wrap">
+			<div class="gx-overview">
+				<div class="gx-overview-item">
+					<div class="gx-overview-icon">
+						<i class="fa-solid fa-calendar-check"></i>
+					</div>
+					<div>
+						<small>Event Dates</small>
+						<strong>September 20–22, 2027</strong>
+					</div>
+				</div>
+
+				<div class="gx-overview-item">
+					<div class="gx-overview-icon">
+						<i class="fa-solid fa-microscope"></i>
+					</div>
+					<div>
+						<small>Scientific Focus</small>
+						<strong>Gene Therapy Commercialization</strong>
+					</div>
+				</div>
+
+				<div class="gx-overview-item">
+					<div class="gx-overview-icon">
+						<i class="fa-solid fa-handshake"></i>
+					</div>
+					<div>
+						<small>Networking</small>
+						<strong>Research, Industry & Investment</strong>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<!-- ========================= PROGRAM INTRO ========================= -->
+
+		<section class="gx-program-section" id="program">
+			<div class="container">
+				<div class="gx-section-heading">
+					<span class="gx-section-label">Summit Agenda</span>
+
+					<h2>Explore the Program</h2>
+
+					<p>
+						Discover three days of scientific exchange, commercialization insights,
+						strategic discussions, and opportunities to connect with the gene therapy
+						innovation community.
+					</p>
+				</div>
+			</div>
+
+			<!-- DAY NAVIGATION -->
+
+			<div class="gx-day-nav-wrap mb-5">
+				<div class="container">
+					<nav class="gx-day-nav" aria-label="Program day navigation">
+						<a class="active" href="#day1"> <span>01</span> Day 1 </a>
+
+						<a href="#day2"> <span>02</span> Day 2 </a>
+
+						<a href="#day3"> <span>03</span> Day 3 </a>
+					</nav>
+				</div>
+			</div>
+
+			<div class="container">
+				<!-- =====================================================
+             DAY 1
+        ====================================================== -->
+
+				<section class="gx-day-block" id="day1">
+					<div class="gx-day-heading">
+						<div class="gx-day-number">01</div>
+
+						<div>
+							<div class="gx-day-date">Monday, September 20, 2027</div>
+
+							<h3>Day 1: Academic IP, Spin-Off Mechanics & Platform Innovations</h3>
+
+							<p class="gx-day-focus">
+								Focus: Academic IP, Spin-Off Mechanics & Platform Innovations
+							</p>
+						</div>
+					</div>
+
+					<div class="gx-timeline">
+						<!-- Registration -->
+
+						<article class="gx-session break">
+							<div class="gx-session-inner">
+								<div class="gx-session-time">
+									<i class="fa-regular fa-clock"></i>
+									<span>08:30 – 09:15 AM</span>
+								</div>
+
+								<div class="gx-session-content">
+									<span class="gx-session-tag gx-tag-green">
+										<i class="fa-solid fa-mug-hot"></i>
+										Welcome
+									</span>
+
+									<h4>Registration & Welcome Coffee</h4>
+								</div>
+							</div>
+						</article>
+
+						<!-- Opening Keynote -->
+
+						<article class="gx-session keynote">
+							<div class="gx-session-inner">
+								<div class="gx-session-time">
+									<i class="fa-regular fa-clock"></i>
+									<span>09:15 – 10:15 AM</span>
+								</div>
+
+								<div class="gx-session-content">
+									<span class="gx-session-tag">
+										<i class="fa-solid fa-microphone-lines"></i>
+										Opening Keynote
+									</span>
+
+									<h4>
+										<strong>Opening Keynote:</strong>
+										The Next Decade of Human-Led Genetic Discovery
+									</h4>
+								</div>
+							</div>
+						</article>
+
+						<!-- University Tech Transfer -->
+
+						<article class="gx-session panel">
+							<div class="gx-session-inner">
+								<div class="gx-session-time">
+									<i class="fa-regular fa-clock"></i>
+									<span>10:15 – 11:30 AM</span>
+								</div>
+
+								<div class="gx-session-content">
+									<span class="gx-session-tag gx-tag-purple">
+										<i class="fa-solid fa-users"></i>
+										Panel Discussion
+									</span>
+
+									<h4>
+										<strong>Panel Discussion:</strong>
+										Unlocking Academic IP — Best Practices for University Tech
+										Transfer and Founder Equity
+									</h4>
+								</div>
+							</div>
+						</article>
+
+						<!-- Networking Break -->
+
+						<article class="gx-session break">
+							<div class="gx-session-inner">
+								<div class="gx-session-time">
+									<i class="fa-regular fa-clock"></i>
+									<span>11:30 AM – 12:00 PM</span>
+								</div>
+
+								<div class="gx-session-content">
+									<span class="gx-session-tag gx-tag-green">
+										<i class="fa-solid fa-people-arrows-left-right"></i>
+										Networking
+									</span>
+
+									<h4>Networking & Exhibition Break</h4>
+								</div>
+							</div>
+						</article>
+
+						<!-- Breakout Sessions -->
+
+						<article class="gx-session">
+							<div class="gx-session-inner">
+								<div class="gx-session-time">
+									<i class="fa-regular fa-clock"></i>
+									<span>12:00 – 01:15 PM</span>
+								</div>
+
+								<div class="gx-session-content">
+									<span class="gx-session-tag">
+										<i class="fa-solid fa-code-branch"></i>
+										Breakout Sessions
+									</span>
+
+									<div class="gx-breakout-grid">
+										<div class="gx-breakout-card">
+											<span>Breakout Session A</span>
+											<h5>
+												Base & Prime Editing — Beyond Double-Stranded DNA
+												Breaks
+											</h5>
+										</div>
+
+										<div class="gx-breakout-card">
+											<span>Breakout Session B</span>
+											<h5>
+												Freedom to Operate (FTO) in Complex Vector
+												Landscapes
+											</h5>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+
+						<!-- Lunch -->
+
+						<article class="gx-session break">
+							<div class="gx-session-inner">
+								<div class="gx-session-time">
+									<i class="fa-regular fa-clock"></i>
+									<span>01:15 – 02:30 PM</span>
+								</div>
+
+								<div class="gx-session-content">
+									<span class="gx-session-tag gx-tag-green">
+										<i class="fa-solid fa-utensils"></i>
+										Networking
+									</span>
+
+									<h4>Networking Lunch</h4>
+								</div>
+							</div>
+						</article>
+
+						<!-- Epigenetic Delivery -->
+
+						<article class="gx-session panel">
+							<div class="gx-session-inner">
+								<div class="gx-session-time">
+									<i class="fa-regular fa-clock"></i>
+									<span>02:30 – 03:45 PM</span>
+								</div>
+
+								<div class="gx-session-content">
+									<span class="gx-session-tag gx-tag-purple">
+										<i class="fa-solid fa-users"></i>
+										Panel Discussion
+									</span>
+
+									<h4>
+										<strong>Panel Discussion:</strong>
+										Epigenetic & Non-Viral Gene Delivery Commercialization
+									</h4>
+								</div>
+							</div>
+						</article>
+
+						<!-- Academic Spin-Offs -->
+
+						<article class="gx-session">
+							<div class="gx-session-inner">
+								<div class="gx-session-time">
+									<i class="fa-regular fa-clock"></i>
+									<span>03:45 – 05:00 PM</span>
+								</div>
+
+								<div class="gx-session-content">
+									<span class="gx-session-tag">
+										<i class="fa-solid fa-lightbulb"></i>
+										Presentation & Case Study
+									</span>
+
+									<h4>
+										<strong>Presentation & Case Study:</strong>
+										Translating Preclinical Academic Proof-of-Concept into
+										Venture-Ready Spin-Offs
+									</h4>
+								</div>
+							</div>
+						</article>
+
+						<!-- Day 1 Reception -->
+
+						<article class="gx-session networking">
+							<div class="gx-session-inner">
+								<div class="gx-session-time">
+									<i class="fa-regular fa-clock"></i>
+									<span>05:00 – 07:00 PM</span>
+								</div>
+
+								<div class="gx-session-content">
+									<span class="gx-session-tag gx-tag-pink">
+										<i class="fa-solid fa-champagne-glasses"></i>
+										Networking Reception
+									</span>
+
+									<h4>
+										<strong>Day 1 Networking Reception:</strong>
+										Melbourne Biomedical Precinct Walk & Welcome Drinks
+									</h4>
+								</div>
+							</div>
+						</article>
+					</div>
+				</section>
+
+				<!-- =====================================================
+             DAY 2
+        ====================================================== -->
+
+				<section class="gx-day-block" id="day2">
+					<div class="gx-day-heading">
+						<div class="gx-day-number">02</div>
+
+						<div>
+							<div class="gx-day-date">Tuesday, September 21, 2027</div>
+
+							<h3>
+								Day 2: Regulatory Pathways, Biomanufacturing (CMC) & Supply Chain
+							</h3>
+
+							<p class="gx-day-focus">
+								Focus: Regulatory Pathways, Biomanufacturing (CMC) & Supply Chain
+							</p>
+						</div>
+					</div>
+
+					<div class="gx-timeline">
+						<!-- Morning Coffee -->
+
+						<article class="gx-session break">
+							<div class="gx-session-inner">
+								<div class="gx-session-time">
+									<i class="fa-regular fa-clock"></i>
+									<span>08:30 – 09:00 AM</span>
+								</div>
+
+								<div class="gx-session-content">
+									<span class="gx-session-tag gx-tag-green">
+										<i class="fa-solid fa-mug-hot"></i>
+										Networking
+									</span>
+
+									<h4>Morning Coffee & Networking</h4>
+								</div>
+							</div>
+						</article>
+
+						<!-- Regulatory Keynote -->
+
+						<article class="gx-session keynote">
+							<div class="gx-session-inner">
+								<div class="gx-session-time">
+									<i class="fa-regular fa-clock"></i>
+									<span>09:00 – 10:15 AM</span>
+								</div>
+
+								<div class="gx-session-content">
+									<span class="gx-session-tag">
+										<i class="fa-solid fa-microphone-lines"></i>
+										Keynote Address
+									</span>
+
+									<h4>
+										<strong>Keynote Address:</strong>
+										Navigating Global Regulatory Approvals (TGA, FDA, EMA) for
+										Novel Vectors
+									</h4>
+								</div>
+							</div>
+						</article>
+
+						<!-- CMC Panel -->
+
+						<article class="gx-session panel">
+							<div class="gx-session-inner">
+								<div class="gx-session-time">
+									<i class="fa-regular fa-clock"></i>
+									<span>10:15 – 11:30 AM</span>
+								</div>
+
+								<div class="gx-session-content">
+									<span class="gx-session-tag gx-tag-purple">
+										<i class="fa-solid fa-users"></i>
+										Panel Discussion
+									</span>
+
+									<h4>
+										<strong>Panel Discussion:</strong>
+										Bridging the CMC Valley of Death — Moving from Flasks to
+										2,000L Bioreactors
+									</h4>
+								</div>
+							</div>
+						</article>
+
+						<!-- Exhibition Break -->
+
+						<article class="gx-session break">
+							<div class="gx-session-inner">
+								<div class="gx-session-time">
+									<i class="fa-regular fa-clock"></i>
+									<span>11:30 AM – 12:00 PM</span>
+								</div>
+
+								<div class="gx-session-content">
+									<span class="gx-session-tag gx-tag-green">
+										<i class="fa-solid fa-people-arrows-left-right"></i>
+										Networking
+									</span>
+
+									<h4>Networking & Exhibition Break</h4>
+								</div>
+							</div>
+						</article>
+
+						<!-- Breakout Sessions -->
+
+						<article class="gx-session">
+							<div class="gx-session-inner">
+								<div class="gx-session-time">
+									<i class="fa-regular fa-clock"></i>
+									<span>12:00 – 01:15 PM</span>
+								</div>
+
+								<div class="gx-session-content">
+									<span class="gx-session-tag">
+										<i class="fa-solid fa-code-branch"></i>
+										Breakout Sessions
+									</span>
+
+									<div class="gx-breakout-grid">
+										<div class="gx-breakout-card">
+											<span>Breakout Session A</span>
+											<h5>
+												Vein-to-Vein Cold-Chain Logistics for Autologous
+												Therapies
+											</h5>
+										</div>
+
+										<div class="gx-breakout-card">
+											<span>Breakout Session B</span>
+											<h5>
+												Establishing Analytical Potency Assays for GMP
+												Release
+											</h5>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+
+						<!-- Lunch -->
+
+						<article class="gx-session break">
+							<div class="gx-session-inner">
+								<div class="gx-session-time">
+									<i class="fa-regular fa-clock"></i>
+									<span>01:15 – 02:30 PM</span>
+								</div>
+
+								<div class="gx-session-content">
+									<span class="gx-session-tag gx-tag-green">
+										<i class="fa-solid fa-utensils"></i>
+										Networking
+									</span>
+
+									<h4>Networking Lunch</h4>
+								</div>
+							</div>
+						</article>
+
+						<!-- GLP Workshop -->
+
+						<article class="gx-session workshop">
+							<div class="gx-session-inner">
+								<div class="gx-session-time">
+									<i class="fa-regular fa-clock"></i>
+									<span>02:30 – 03:45 PM</span>
+								</div>
+
+								<div class="gx-session-content">
+									<span class="gx-session-tag gx-tag-orange">
+										<i class="fa-solid fa-chalkboard-user"></i>
+										Interactive Workshop
+									</span>
+
+									<h4>
+										<strong>Interactive Workshop:</strong>
+										Structuring Preclinical Studies to Satisfy GLP Off-Target
+										Safety Profiling
+									</h4>
+								</div>
+							</div>
+						</article>
+
+						<!-- CDMO Panel -->
+
+						<article class="gx-session panel">
+							<div class="gx-session-inner">
+								<div class="gx-session-time">
+									<i class="fa-regular fa-clock"></i>
+									<span>03:45 – 05:00 PM</span>
+								</div>
+
+								<div class="gx-session-content">
+									<span class="gx-session-tag gx-tag-purple">
+										<i class="fa-solid fa-users"></i>
+										Panel Discussion
+									</span>
+
+									<h4>
+										<strong>Panel Discussion:</strong>
+										CDMO Management vs. Building Internal GMP Capacity
+									</h4>
+								</div>
+							</div>
+						</article>
+
+						<!-- Gala Dinner -->
+
+						<article class="gx-session gala">
+							<div class="gx-session-inner">
+								<div class="gx-session-time">
+									<i class="fa-regular fa-clock"></i>
+									<span>07:00 – 10:00 PM</span>
+								</div>
+
+								<div class="gx-session-content">
+									<span class="gx-session-tag gx-tag-gold">
+										<i class="fa-solid fa-utensils"></i>
+										Official Dinner
+									</span>
+
+									<h4>
+										<strong>Official Conference Gala Dinner</strong>
+										(CBD Waterfront Venue)
+									</h4>
+								</div>
+							</div>
+						</article>
+					</div>
+				</section>
+
+				<!-- =====================================================
+             DAY 3
+        ====================================================== -->
+
+				<section class="gx-day-block" id="day3">
+					<div class="gx-day-heading">
+						<div class="gx-day-number">03</div>
+
+						<div>
+							<div class="gx-day-date">Wednesday, September 22, 2027</div>
+
+							<h3>Day 3: Venture Capital, Health Economics & Market Expansion</h3>
+
+							<p class="gx-day-focus">
+								Focus: Venture Capital, Health Economics & Market Expansion
+							</p>
+						</div>
+					</div>
+
+					<div class="gx-timeline">
+						<!-- Morning Coffee -->
+
+						<article class="gx-session break">
+							<div class="gx-session-inner">
+								<div class="gx-session-time">
+									<i class="fa-regular fa-clock"></i>
+									<span>08:30 – 09:00 AM</span>
+								</div>
+
+								<div class="gx-session-content">
+									<span class="gx-session-tag gx-tag-green">
+										<i class="fa-solid fa-mug-hot"></i>
+										Networking
+									</span>
+
+									<h4>Morning Coffee & Networking</h4>
+								</div>
+							</div>
+						</article>
+
+						<!-- VC Panel -->
+
+						<article class="gx-session panel">
+							<div class="gx-session-inner">
+								<div class="gx-session-time">
+									<i class="fa-regular fa-clock"></i>
+									<span>09:00 – 10:15 AM</span>
+								</div>
+
+								<div class="gx-session-content">
+									<span class="gx-session-tag gx-tag-purple">
+										<i class="fa-solid fa-chart-line"></i>
+										Venture Capital Panel
+									</span>
+
+									<h4>
+										<strong>Venture Capital Panel:</strong>
+										What Life-Science Investors Look for in Series A Gene
+										Therapy Startups
+									</h4>
+								</div>
+							</div>
+						</article>
+
+						<!-- Reimbursement Models -->
+
+						<article class="gx-session">
+							<div class="gx-session-inner">
+								<div class="gx-session-time">
+									<i class="fa-regular fa-clock"></i>
+									<span>10:15 – 11:30 AM</span>
+								</div>
+
+								<div class="gx-session-content">
+									<span class="gx-session-tag">
+										<i class="fa-solid fa-file-lines"></i>
+										Presentation
+									</span>
+
+									<h4>
+										<strong>Presentation:</strong>
+										Designing Value-Based Reimbursement and Installment Models
+										for Curative Gene Therapies
+									</h4>
+								</div>
+							</div>
+						</article>
+
+						<!-- Networking Break -->
+
+						<article class="gx-session break">
+							<div class="gx-session-inner">
+								<div class="gx-session-time">
+									<i class="fa-regular fa-clock"></i>
+									<span>11:30 AM – 12:00 PM</span>
+								</div>
+
+								<div class="gx-session-content">
+									<span class="gx-session-tag gx-tag-green">
+										<i class="fa-solid fa-people-arrows-left-right"></i>
+										Networking
+									</span>
+
+									<h4>Networking & Exhibition Break</h4>
+								</div>
+							</div>
+						</article>
+
+						<!-- Market Expansion Panel -->
+
+						<article class="gx-session panel">
+							<div class="gx-session-inner">
+								<div class="gx-session-time">
+									<i class="fa-regular fa-clock"></i>
+									<span>12:00 – 01:15 PM</span>
+								</div>
+
+								<div class="gx-session-content">
+									<span class="gx-session-tag gx-tag-purple">
+										<i class="fa-solid fa-users"></i>
+										Panel Discussion
+									</span>
+
+									<h4>
+										<strong>Panel Discussion:</strong>
+										Expanding Beyond Monogenic Rare Diseases — Cardiovascular,
+										Oncology, and Polygenic Targets
+									</h4>
+								</div>
+							</div>
+						</article>
+
+						<!-- Lunch -->
+
+						<article class="gx-session break">
+							<div class="gx-session-inner">
+								<div class="gx-session-time">
+									<i class="fa-regular fa-clock"></i>
+									<span>01:15 – 02:30 PM</span>
+								</div>
+
+								<div class="gx-session-content">
+									<span class="gx-session-tag gx-tag-green">
+										<i class="fa-solid fa-utensils"></i>
+										Networking
+									</span>
+
+									<h4>Networking Lunch</h4>
+								</div>
+							</div>
+						</article>
+
+						<!-- Investor Pitch Competition -->
+
+						<article class="gx-session pitch">
+							<div class="gx-session-inner">
+								<div class="gx-session-time">
+									<i class="fa-regular fa-clock"></i>
+									<span>02:30 – 04:00 PM</span>
+								</div>
+
+								<div class="gx-session-content">
+									<span class="gx-session-tag">
+										<i class="fa-solid fa-trophy"></i>
+										Live Competition
+									</span>
+
+									<h4>
+										<strong>Live Investor Pitch Competition:</strong>
+										6 Selected Academic Spin-offs Pitch to Global Biopharma
+										Investors
+									</h4>
+								</div>
+							</div>
+						</article>
+
+						<!-- Closing Remarks -->
+
+						<article class="gx-session networking">
+							<div class="gx-session-inner">
+								<div class="gx-session-time">
+									<i class="fa-regular fa-clock"></i>
+									<span>04:00 – 04:30 PM</span>
+								</div>
+
+								<div class="gx-session-content">
+									<span class="gx-session-tag gx-tag-pink">
+										<i class="fa-solid fa-flag-checkered"></i>
+										Closing Session
+									</span>
+
+									<h4>Pitch Competition Winner Announcement & Closing Remarks</h4>
+								</div>
+							</div>
+						</article>
+					</div>
+				</section>
+			</div>
+		</section>
+
+		<!-- ========================= REGISTRATION CTA ========================= -->
+
+		<section class="gx-cta-section">
+			<div class="container">
+				<div class="gx-cta">
+					<div class="row align-items-center g-4">
+						<div class="col-lg-8">
+							<span class="gx-eyebrow mb-3">
+								<span class="gx-eyebrow-dot"></span>
+								September 20–22, 2027
+							</span>
+
+							<h2>Be Part of the GeneX & CellX Summit 2027</h2>
+
+							<p>
+								Join researchers, biotechnology innovators, technology transfer
+								professionals, and investors in Melbourne for three days of
+								scientific and commercial collaboration.
+							</p>
+						</div>
+
+						<div class="col-lg-4 text-lg-end">
+							<a href="registration_form.html" class="gx-btn-primary">
+								Secure Your Place
+								<i class="fa-solid fa-arrow-right"></i>
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- ========================= FOOTER ========================= -->
+
+		<footer class="genex-footer">
+			<div class="container">
+				<div class="row gy-5">
+					<!-- COLUMN 1: COMPANY INFORMATION -->
+					<div class="col-lg-4 col-md-6">
+						<div class="footer-brand">
+							<!-- Company Logo -->
+							<a href="https://www.scientificprism.com/" class="footer-logo">
+								<img
+									src="assets/prism_logo_footer.png"
+									alt="Prism"
+									class="img-fluid"
+								/>
+							</a>
+
+							<!-- <h4 class="footer-company-name">
+                        GeneX  & CellX Summit 2027
+                    </h4> -->
+
+							<p class="footer-description">
+								PRISM takes pride to connect the empirical and systematic minds of
+								both the budding researchers and the experience scientists help
+								promote change in the world for a better human welfare.
+							</p>
+
+							<ul class="footer-contact-list">
+								<li>
+									<i class="fa-solid fa-location-dot"></i>
+									<span> 302/480 Collins Street, Melbourne, VIC 3000 </span>
+								</li>
+
+								<li>
+									<i class="fa-solid fa-phone"></i>
+									<a href="tel:+61 416 000 202"> +61 416 000 202 </a>
+								</li>
+
+								<li>
+									<i class="fa-solid fa-envelope"></i>
+									<a href="mailto:writeus@scientificprism.com">
+										writeus@scientificprism.com
+									</a>
+								</li>
+							</ul>
+
+							<!-- Social Links -->
+							<div class="footer-social-links">
+								<a
+									href="https://www.linkedin.com/company/genex-commercialization-summit-2027/posts/?viewAsMember=true"
+									aria-label="LinkedIn"
+								>
+									<i class="fa-brands fa-linkedin-in"></i>
+								</a>
+
+								<!-- <a href="#" aria-label="Facebook">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="#" aria-label="X">
+                  <i class="fa-brands fa-x-twitter"></i>
+                </a>
+
+                <a href="#" aria-label="Instagram">
+                  <i class="fa-brands fa-instagram"></i>
+                </a> -->
+							</div>
+						</div>
+					</div>
+
+					<!-- COLUMN 2: QUICK LINKS -->
+					<div class="col-lg-2 col-md-6">
+						<div class="footer-column">
+							<h5 class="footer-heading">Quick Links</h5>
+
+							<ul class="footer-links">
+								<li><a href="index.html">Home</a></li>
+								<li><a href="about.html">About GeneX</a></li>
+								<li><a href="key-topics.html">Key Topics</a></li>
+								<li><a href="program.html">Conference Program</a></li>
+								<li><a href="chair.html">Conference Chair</a></li>
+								<li><a href="registration_form.html">Registration</a></li>
+								<li><a href="contact.html">Contact Us</a></li>
+							</ul>
+						</div>
+					</div>
+
+					<!-- COLUMN 3: CONFERENCE INFORMATION -->
+					<div class="col-lg-3 col-md-6">
+						<div class="footer-column">
+							<h5 class="footer-heading">Conference Information</h5>
+
+							<ul class="footer-links">
+								<li>
+									<a href="registration_form.html"> Registration &amp; Passes </a>
+								</li>
+
+								<li>
+									<a href="abstract-submission.html"> Abstract Submission </a>
+								</li>
+
+								<li>
+									<a href="sponsors.html"> Sponsorship &amp; Exhibition </a>
+								</li>
+
+								<li>
+									<a href="venue.html"> Venue &amp; Accommodation </a>
+								</li>
+
+								<li>
+									<a href="contact.html"> General Enquiries </a>
+								</li>
+							</ul>
+
+							<div class="footer-event-info">
+								<div class="footer-event-icon">
+									<i class="fa-regular fa-calendar-days"></i>
+								</div>
+
+								<div>
+									<span>Conference Dates</span>
+									<strong>September 20–22, 2027</strong>
+								</div>
+							</div>
+
+							<div class="footer-event-info">
+								<div class="footer-event-icon">
+									<i class="fa-solid fa-location-dot"></i>
+								</div>
+
+								<div>
+									<span>Conference Location</span>
+									<strong>Melbourne, Australia</strong>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<!-- COLUMN 4: NEWSLETTER -->
+					<div class="col-lg-3 col-md-6">
+						<div class="footer-column">
+							<h5 class="footer-heading">Stay Connected</h5>
+
+							<p class="footer-newsletter-text">
+								Stay informed about conference announcements, registration
+								deadlines, speakers, and program updates.
+							</p>
+
+							<form
+								class="footer-newsletter-form"
+								action="newsletter.php"
+								method="post"
+							>
+								<label for="footer-newsletter-email" class="visually-hidden">
+									Email address
+								</label>
+
+								<div class="footer-input-group">
+									<input
+										type="email"
+										id="footer-newsletter-email"
+										name="email"
+										placeholder="Enter your email address"
+										autocomplete="email"
+										required
+									/>
+
+									<button type="submit" aria-label="Subscribe to newsletter">
+										<i class="fa-solid fa-arrow-right"></i>
+									</button>
+								</div>
+
+								<div class="footer-privacy-note">
+									<i class="fa-solid fa-shield-halved"></i>
+									Your email will be handled responsibly.
+								</div>
+							</form>
+
+							<div class="footer-sponsor-contact">
+								<span>Sponsorship Enquiries</span>
+								<a href="mailto:sponsors@genexsummit.com.au">
+									sponsors@genexsummit.com.au
+								</a>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- FOOTER BOTTOM -->
+				<div class="footer-bottom">
+					<div class="row align-items-center gy-3">
+						<div class="col-md-6">
+							<p class="footer-copyright">
+								&copy; 2027 GeneX & CellX Summit. All rights reserved.
+							</p>
+						</div>
+
+						<div class="col-md-6">
+							<div class="footer-bottom-links">
+								<a href="privacy-policy.html">Privacy Policy</a>
+								<a href="terms.html">Terms &amp; Conditions</a>
+								<a href="#top" class="footer-back-top">
+									Back to Top <i class="fa-solid fa-arrow-up"></i>
+								</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+		<!-- Bootstrap JS -->
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+		<script>
+			document.addEventListener('DOMContentLoaded', function () {
+				const dayLinks = document.querySelectorAll('.gx-day-nav a');
+				const daySections = document.querySelectorAll('.gx-day-block');
+
+				// Update the active day navigation link while scrolling.
+				if ('IntersectionObserver' in window) {
+					const observer = new IntersectionObserver(
+						function (entries) {
+							entries.forEach(function (entry) {
+								if (entry.isIntersecting) {
+									dayLinks.forEach(function (link) {
+										link.classList.toggle(
+											'active',
+											link.getAttribute('href') === '#' + entry.target.id
+										);
+									});
+								}
+							});
+						},
+						{
+							rootMargin: '-25% 0px -60% 0px',
+							threshold: 0,
+						}
+					);
+
+					daySections.forEach(function (section) {
+						observer.observe(section);
+					});
+				}
+
+				// Close the mobile navigation after selecting a link.
+				const navbarCollapse = document.getElementById('mainNav');
+				const navbar = navbarCollapse.closest('.navbar');
+				const program = document.getElementById('program');
+				const syncDayNavigation = () => {
+					program.style.setProperty(
+						'--gx-program-nav-offset',
+						`${navbar.offsetHeight}px`
+					);
+				};
+				syncDayNavigation();
+				if ('ResizeObserver' in window)
+					new ResizeObserver(syncDayNavigation).observe(navbar);
+				const navbarLinks = navbarCollapse.querySelectorAll('.nav-link, .btn-gx');
+
+				navbarLinks.forEach(function (link) {
+					link.addEventListener('click', function () {
+						if (window.innerWidth < 992 && navbarCollapse.classList.contains('show')) {
+							bootstrap.Collapse.getOrCreateInstance(navbarCollapse).hide();
+						}
+					});
+				});
+			});
+		</script>
+	</body>
+</html>
