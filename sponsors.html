@@ -5,7 +5,7 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<meta name="description" content="GeneX &amp; CellX Global Innovation Forum 2027 — 20–22 September 2027 | Melbourne, Australia" />
 		<title>Sponsorship &amp; Exhibition Opportunities | GeneX &amp; CellX Global Innovation Forum 2027</title>
-		<link rel="shortcut icon" href="./assets/dna-favicon.png" type="image/x-icon" />
+		<link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
 
 		<link
 			href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
@@ -1368,13 +1368,18 @@
 			href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&display=swap"
 		/>
 		<script defer src="./assets/js/main.js"></script>
+			<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400..800&family=Playfair+Display:ital,wght@0,600;1,500;1,600;1,700&display=swap" />
+		<link rel="stylesheet" href="./assets/css/subpages.css" />
 	</head>
-<body id="top">
+<body id="top" class="gx-subpage">
+		<div class="gx-scroll-progress" aria-hidden="true"></div>
 <nav class="navbar navbar-expand-xxl sticky-top forum-navbar">
   <div class="container-fluid">
     <a class="navbar-brand d-flex align-items-center" href="index.html" aria-label="GeneX &amp; CellX Global Innovation Forum 2027">
-      <span class="brand-mark"><i class="fa-solid fa-dna" aria-hidden="true"></i></span>
-      <span>GeneX &amp; CellX<small class="d-block">GLOBAL INNOVATION FORUM 2027</small></span>
+      <span class="brand-mark"><svg viewBox="0 0 32 32" width="18" height="18" fill="none" aria-hidden="true"><path d="M9 6C9 12 23 12 23 16C23 20 9 20 9 26" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M23 6C23 12 9 12 9 16C9 20 23 20 23 26" stroke="#FFFFFF" stroke-opacity="0.88" stroke-width="2.4" stroke-linecap="round"/><line x1="12" y1="10" x2="20" y2="10" stroke="currentColor" stroke-opacity="0.75" stroke-width="1.6" stroke-linecap="round"/><line x1="12" y1="22" x2="20" y2="22" stroke="currentColor" stroke-opacity="0.75" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+      <span>GeneX &amp; CellX<small class="d-block">FORUM 2027</small></span>
     </a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
     <div class="collapse navbar-collapse" id="mainNav">
@@ -1403,39 +1408,93 @@
   </div>
 </nav>
 <header class="forum-page-hero about-hero">
-<div class="container">
-<h1>Sponsorship &amp; Exhibition Opportunities</h1>
-<div class="forum-prose">
-<p>Position your organisation at the centre of global conversations in gene and cell therapy. The Forum offers a platform for companies and organisations to connect with researchers, clinical and industry leaders, technology developers, investors and decision-makers.</p>
-<p>Sponsorship and exhibition participation can help your organisation build visibility, introduce products and services, develop strategic relationships and engage directly with professionals working across the advanced therapies landscape.</p>
-</div>
-</div>
+  <img class="gx-hero-bg-img" src="assets/page-sponsors.jpg" alt="" width="1344" height="756" />
+  <div class="gx-hero-bg-scrim" aria-hidden="true"></div>
+  <canvas class="gx-hero-particles" data-particle-style="network" aria-hidden="true"></canvas>
+  <div class="container">
+    <span class="gx-sub-hero-eyebrow">Strategic Partnerships</span>
+    <h1>Sponsorship &amp; <em>Exhibition</em> Opportunities</h1>
+    <div class="forum-prose">
+      <p>Position your organisation at the centre of global conversations in gene and cell therapy. The Forum offers a platform for companies and organisations to connect with researchers, clinical and industry leaders, technology developers, investors and decision-makers.</p>
+      <p>Sponsorship and exhibition participation can help your organisation build visibility, introduce products and services, develop strategic relationships and engage directly with professionals working across the advanced therapies landscape.</p>
+    </div>
+  </div>
 </header>
 <main>
-<section class="forum-section" id="sponsor-exhibit">
-  <div class="container">
-    <h2>Potential partner categories</h2>
-    <ul class="forum-list">
-<li>Biotechnology and biopharmaceutical companies</li>
-<li>Gene and cell therapy technology developers</li>
-<li>Laboratory equipment, reagents and consumables providers</li>
-<li>CDMOs, CROs and specialist service providers</li>
-<li>Manufacturing, analytical and quality technology companies</li>
-<li>Clinical research and regulatory consulting organisations</li>
-<li>Investors, innovation networks and research institutions</li>
-</ul>
-  </div>
-</section>
-<section class="forum-section forum-alternate" id="gx-reserve-package">
-  <div class="container">
-    <h2>Partner With Us</h2>
-    <div class="forum-prose">
-<p>Explore sponsorship and exhibition opportunities. Contact the conference team for the prospectus and available packages.</p>
-</div>
-<div class="forum-actions"><a class="btn btn-primary" href="contact.html">Contact</a>
-</div>
-  </div>
-</section>
+  <canvas class="gx-dna-particles" id="gxDnaParticles" aria-hidden="true"></canvas>
+  <section class="forum-section" id="sponsor-exhibit">
+    <div class="container">
+      <figure class="gx-sub-media gx-sub-media--pano mb-5">
+        <img src="assets/page-sponsors.jpg" alt="Modern biotechnology exhibition pavilion and executive partnership lounge" width="1344" height="756" loading="lazy" />
+        <figcaption class="gx-sub-media-badge">EXHIBITION PAVILION &middot; MELBOURNE 2027</figcaption>
+      </figure>
+
+      <span class="gx-sub-kicker">Who Exhibits</span>
+      <h2>Potential <em>Partner</em> Categories</h2>
+      <div class="gx-sponsors-bento">
+        <article class="gx-sub-card gx-sub-card--dark gx-sub-card--span2">
+          <span class="gx-sub-num">01</span>
+          <h3>Biotechnology &amp; Biopharmaceutical Companies</h3>
+          <p class="mb-0">Lead strategic conversations with clinical investigators, translational teams, and global therapeutics pioneers across gene and cell medicine.</p>
+        </article>
+        <article class="gx-sub-card">
+          <span class="gx-sub-num">02</span>
+          <h3>Gene &amp; Cell Technology Developers</h3>
+          <p class="mb-0">Showcase next-generation vectors, editing tools, and cell engineering platforms.</p>
+        </article>
+        <article class="gx-sub-card">
+          <span class="gx-sub-num">03</span>
+          <h3>Laboratory Equipment &amp; Reagents</h3>
+          <p class="mb-0">Present consumables, instruments, and workflow solutions to research labs.</p>
+        </article>
+        <article class="gx-sub-card">
+          <span class="gx-sub-num">04</span>
+          <h3>CDMOs, CROs &amp; Specialist Providers</h3>
+          <p class="mb-0">Connect with therapeutic developers seeking clinical and manufacturing scale-up partners.</p>
+        </article>
+        <article class="gx-sub-card">
+          <span class="gx-sub-num">05</span>
+          <h3>Manufacturing, Analytical &amp; Quality</h3>
+          <p class="mb-0">Demonstrate GMP automation, QC analytics, and process release technologies.</p>
+        </article>
+        <article class="gx-sub-card">
+          <span class="gx-sub-num">06</span>
+          <h3>Clinical &amp; Regulatory Consulting</h3>
+          <p class="mb-0">Advise sponsors navigating multi-region clinical trials and compliance pathways.</p>
+        </article>
+        <article class="gx-sub-card gx-sub-card--span2">
+          <span class="gx-sub-num">07</span>
+          <h3>Investors, Innovation Networks &amp; Research Institutions</h3>
+          <p class="mb-0">Build early relationships with venture partners, academic spinouts, and international translation hubs.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="forum-section forum-closing" id="gx-reserve-package">
+    <div class="container">
+      <div class="gx-closing-grid">
+        <div>
+          <span class="gx-sub-kicker">Collaborate With Us</span>
+          <h2>Partner <em>With Us</em></h2>
+          <div class="forum-prose">
+            <p>Explore sponsorship and exhibition opportunities. Contact the conference team for the prospectus and available packages.</p>
+          </div>
+          <div class="forum-actions mt-4">
+            <a class="btn btn-primary" href="contact.html">Contact the Team</a>
+          </div>
+        </div>
+        <aside class="gx-closing-panel" aria-label="Partnership inquiry">
+          <p class="gx-closing-panel-kicker">Direct Partnership Desk</p>
+          <ul class="gx-closing-facts">
+            <li><span>Email</span><strong>sponsors@genexsummit.com.au</strong></li>
+            <li><span>Phone</span><strong>+61 416 000 202</strong></li>
+            <li><span>Packages</span><strong>Headline, Track, Exhibition &amp; Networking</strong></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
 </main>
 <footer class="genex-footer" id="contact">
   <div class="container">

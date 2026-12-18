@@ -44,27 +44,61 @@ html {
 	position: fixed;
 	inset: 0;
 	z-index: 9999;
-	background-color: var(--gx-ink);
+	background-color: transparent;
 	display: flex;
 	align-items: center;
 	justify-content: center;
 	padding: 2rem;
-	transition: transform 0.78s cubic-bezier(0.77, 0, 0.175, 1),
-		visibility 0.78s ease;
+	transition: visibility 0.95s ease;
+}
+
+.gx-preloader-door {
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	width: 50.5%;
+	background-color: var(--gx-ink);
+	z-index: 1;
+	transition: transform 0.85s cubic-bezier(0.77, 0, 0.175, 1) 0.18s;
 	will-change: transform;
 }
 
+.gx-preloader-door--left {
+	left: 0;
+	border-right: 1px solid rgba(204, 139, 101, 0.22);
+}
+
+.gx-preloader-door--right {
+	right: 0;
+	border-left: 1px solid rgba(204, 139, 101, 0.22);
+}
+
 .gx-preloader.is-done {
-	transform: translateY(-100%);
 	visibility: hidden;
 	pointer-events: none;
 }
 
+.gx-preloader.is-done .gx-preloader-door--left {
+	transform: translateX(-100%);
+}
+
+.gx-preloader.is-done .gx-preloader-door--right {
+	transform: translateX(100%);
+}
+
 .gx-preloader-inner {
+	position: relative;
+	z-index: 2;
 	display: flex;
 	flex-direction: column;
 	align-items: center;
 	gap: 1.25rem;
+	transition: opacity 0.38s ease, transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.gx-preloader.is-done .gx-preloader-inner {
+	opacity: 0;
+	transform: scale(0.92);
 }
 
 .gx-preloader-frames {
@@ -100,6 +134,7 @@ html {
 	from {
 		clip-path: inset(100% 0 0 0);
 	}
+
 	to {
 		clip-path: inset(0 0 0 0);
 	}
@@ -183,6 +218,7 @@ html {
 	from {
 		clip-path: inset(0 100% 0 0);
 	}
+
 	to {
 		clip-path: inset(0 0% 0 0);
 	}
@@ -192,6 +228,7 @@ html {
 	from {
 		transform: scaleX(0);
 	}
+
 	to {
 		transform: scaleX(1);
 	}
@@ -275,15 +312,15 @@ body.gx-home .navbar-brand small {
 }
 
 body.gx-home .brand-mark {
-	width: 30px;
-	height: 30px;
-	border-radius: 7px;
+	width: 32px;
+	height: 32px;
+	border-radius: 8px;
 	display: inline-flex;
 	align-items: center;
 	justify-content: center;
-	background-color: var(--gx-copper);
-	color: var(--gx-ink);
-	font-size: 0.85rem;
+	background-color: var(--gx-ink-card);
+	border: 1px solid rgba(204, 139, 101, 0.45);
+	color: var(--gx-copper);
 	flex-shrink: 0;
 }
 
@@ -357,6 +394,7 @@ body.gx-home .forum-register:hover {
 		background-color: var(--gx-ink-card);
 		border: 1px solid var(--gx-border-ink);
 	}
+
 	body.gx-home .forum-register {
 		margin-top: 0.75rem;
 		width: 100%;
@@ -527,6 +565,7 @@ body.gx-home .forum-register:hover {
 		opacity: 0;
 		transform: rotateX(-90deg) translateY(16px);
 	}
+
 	100% {
 		opacity: 1;
 		transform: rotateX(0deg) translateY(0);
@@ -570,12 +609,15 @@ body.gx-home .forum-register:hover {
 		flex-direction: column;
 		gap: 1.15rem;
 	}
+
 	.gx-hero-display {
 		font-size: clamp(2.4rem, 10vw, 4.2rem);
 	}
+
 	.gx-slide-bottom {
 		justify-content: flex-start;
 	}
+
 	.gx-hero-display-sub {
 		text-align: left;
 	}
@@ -604,30 +646,26 @@ body.gx-home .btn-primary:hover {
 	transform: translateY(-2px);
 }
 
-.gx-home-hero .btn-outline-light,
-.gx-home-agenda .btn-outline-light,
-.forum-closing .btn-outline-light {
+.gx-home-hero .btn-outline-light {
 	background-color: transparent;
 	border: 1px solid rgba(227, 220, 210, 0.48);
 	color: var(--gx-sand);
 }
 
-.gx-home-hero .btn-outline-light:hover,
-.gx-home-agenda .btn-outline-light:hover,
-.forum-closing .btn-outline-light:hover {
+.gx-home-hero .btn-outline-light:hover {
 	background-color: var(--gx-copper);
 	border-color: var(--gx-copper);
 	color: var(--gx-ink);
 	transform: translateY(-2px);
 }
 
-.gx-home-main .forum-section:not(.gx-home-agenda):not(.forum-closing) .btn-outline-light {
+.gx-home-main .forum-section .btn-outline-light {
 	background-color: transparent;
 	border: 1px solid var(--gx-ink);
 	color: var(--gx-ink);
 }
 
-.gx-home-main .forum-section:not(.gx-home-agenda):not(.forum-closing) .btn-outline-light:hover {
+.gx-home-main .forum-section .btn-outline-light:hover {
 	background-color: var(--gx-ink);
 	border-color: var(--gx-ink);
 	color: var(--gx-sand);
@@ -776,7 +814,7 @@ body.gx-home .btn-primary:hover {
 	line-height: 1.65;
 }
 
-.gx-home .forum-prose p + p {
+.gx-home .forum-prose p+p {
 	margin-top: 0.95rem;
 }
 
@@ -825,6 +863,7 @@ body.gx-home .btn-primary:hover {
 	.gx-overview-grid {
 		grid-template-columns: 1fr;
 	}
+
 	.gx-overview-reverse .gx-visual-frame {
 		order: 2;
 	}
@@ -834,9 +873,15 @@ body.gx-home .btn-primary:hover {
    About the Forum (#overview) — Warm Ivory Editorial Redesign
    ========================================================================== */
 .gx-home .gx-home-overview {
-	background-color: #EAE4DA;
+	position: relative;
+	background-color: transparent;
 	padding: clamp(5.5rem, 8vw, 8.5rem) 0;
 	border-top: 1px solid rgba(16, 12, 13, 0.08);
+}
+
+.gx-home .gx-home-overview > .container {
+	position: relative;
+	z-index: 2;
 }
 
 .gx-about-grid {
@@ -895,7 +940,7 @@ body.gx-home .btn-primary:hover {
 	margin-bottom: 0;
 }
 
-.gx-about-prose p + p {
+.gx-about-prose p+p {
 	margin-top: 1.25rem;
 }
 
@@ -1037,9 +1082,11 @@ body.gx-home .btn-primary:hover {
 		grid-template-columns: 1fr;
 		gap: 2.5rem;
 	}
+
 	.gx-about-prose {
 		max-width: 100%;
 	}
+
 	.gx-about-figure img {
 		aspect-ratio: 16 / 10;
 	}
@@ -1049,9 +1096,11 @@ body.gx-home .btn-primary:hover {
 	.gx-home .gx-home-overview {
 		padding: 4rem 0;
 	}
+
 	.gx-home .gx-home-overview .gx-about-heading {
 		font-size: clamp(2.35rem, 10vw, 3rem);
 	}
+
 	.gx-about-badge {
 		left: 0.9rem;
 		bottom: 0.9rem;
@@ -1060,6 +1109,7 @@ body.gx-home .btn-primary:hover {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
 	.gx-home-overview.gx-about-animate .gx-about-eyebrow,
 	.gx-home-overview.gx-about-animate .gx-about-heading,
 	.gx-home-overview.gx-about-animate .gx-about-prose p,
@@ -1075,9 +1125,36 @@ body.gx-home .btn-primary:hover {
    Why Attend? (#why-attend) — Interactive 2-Column Editorial Showcase
    ========================================================================== */
 .gx-home .gx-why-showcase {
-	background-color: #EAE4DA;
-	padding: clamp(4.75rem, 7vw, 7rem) 0;
-	border-top: 1px solid #DFD7CB;
+	position: relative;
+	background-color: transparent;
+	padding: 0;
+	border-top: 1px solid var(--gx-border-ink);
+}
+
+/* Top Dark Header Banner Component with Moving DNA Helix */
+.gx-why-banner {
+	position: relative;
+	z-index: 2;
+	overflow: hidden;
+	background-color: var(--gx-ink);
+	color: var(--gx-sand);
+	padding: clamp(4.25rem, 6vw, 5.75rem) 0 clamp(2.75rem, 4vw, 3.5rem);
+}
+
+.gx-why-banner > .container {
+	position: relative;
+	z-index: 2;
+}
+
+.gx-why-dna {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	pointer-events: none;
+	z-index: 0;
+	-webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 10%, #000 90%, transparent 100%);
+	mask-image: linear-gradient(90deg, transparent 0%, #000 10%, #000 90%, transparent 100%);
 }
 
 .gx-why-header {
@@ -1085,9 +1162,18 @@ body.gx-home .btn-primary:hover {
 	justify-content: space-between;
 	align-items: flex-end;
 	gap: 2rem;
-	padding-bottom: 1.75rem;
-	margin-bottom: clamp(2rem, 3.5vw, 2.75rem);
-	border-bottom: 1px solid #D9D0C3;
+	margin-bottom: 0;
+}
+
+.gx-why-body {
+	position: relative;
+	background-color: transparent;
+	padding: clamp(3rem, 5vw, 4.75rem) 0 clamp(4.75rem, 7vw, 7rem);
+}
+
+.gx-why-body > .container {
+	position: relative;
+	z-index: 2;
 }
 
 .gx-bento-eyebrow {
@@ -1098,7 +1184,7 @@ body.gx-home .btn-primary:hover {
 	font-weight: 800;
 	letter-spacing: 0.2em;
 	text-transform: uppercase;
-	color: #A66E4F;
+	color: var(--gx-copper);
 	margin-bottom: 0.75rem;
 }
 
@@ -1107,7 +1193,7 @@ body.gx-home .btn-primary:hover {
 	display: block;
 	width: 24px;
 	height: 1.5px;
-	background-color: #C78F70;
+	background-color: var(--gx-copper);
 }
 
 .gx-home .gx-why-showcase .gx-bento-heading {
@@ -1116,7 +1202,7 @@ body.gx-home .btn-primary:hover {
 	font-size: clamp(2.6rem, 4.6vw, 4.1rem);
 	line-height: 1.04;
 	letter-spacing: -0.035em;
-	color: #171615;
+	color: var(--gx-white);
 	margin-bottom: 0;
 }
 
@@ -1124,7 +1210,7 @@ body.gx-home .btn-primary:hover {
 	font-family: 'Cormorant Garamond', var(--gx-font-serif), Georgia, serif;
 	font-style: italic;
 	font-weight: 500;
-	color: #171615;
+	color: var(--gx-copper);
 }
 
 .gx-why-header-right {
@@ -1137,18 +1223,18 @@ body.gx-home .btn-primary:hover {
 	font-weight: 800;
 	letter-spacing: 0.16em;
 	text-transform: uppercase;
-	color: #B47857;
+	color: var(--gx-copper);
 	margin-bottom: 0.4rem;
 }
 
 .gx-why-sub {
 	font-size: 0.84rem;
 	line-height: 1.55;
-	color: #77736E;
+	color: #CFC6BA;
 	margin-bottom: 0;
 }
 
-/* 2-Column Showcase Grid */
+/* 2-Column Showcase Grid (Warm Ivory #EAE4DA) */
 .gx-why-grid {
 	display: grid;
 	grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
@@ -1371,16 +1457,72 @@ body.gx-home .btn-primary:hover {
 		transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.gx-why-showcase.gx-why-animate.is-visible .gx-why-header-left { opacity: 1; transform: none; transition-delay: 0.05s; }
-.gx-why-showcase.gx-why-animate.is-visible .gx-why-header-right { opacity: 1; transform: none; transition-delay: 0.14s; }
-.gx-why-showcase.gx-why-animate.is-visible .gx-why-stage { opacity: 1; transform: none; transition-delay: 0.16s; }
-.gx-why-showcase.gx-why-animate.is-visible .gx-why-thumbs { opacity: 1; transform: none; transition-delay: 0.3s; }
-.gx-why-showcase.gx-why-animate.is-visible .gx-why-item:nth-child(1) { opacity: 1; transform: translateX(10px); transition-delay: 0.18s; }
-.gx-why-showcase.gx-why-animate.is-visible .gx-why-item:nth-child(2) { opacity: 1; transform: none; transition-delay: 0.26s; }
-.gx-why-showcase.gx-why-animate.is-visible .gx-why-item:nth-child(3) { opacity: 1; transform: none; transition-delay: 0.34s; }
-.gx-why-showcase.gx-why-animate.is-visible .gx-why-item:nth-child(4) { opacity: 1; transform: none; transition-delay: 0.42s; }
-.gx-why-showcase.gx-why-animate.is-visible .gx-why-item:nth-child(5) { opacity: 1; transform: none; transition-delay: 0.5s; }
-.gx-why-showcase.gx-why-animate.is-visible .gx-why-item:nth-child(6) { opacity: 1; transform: none; transition-delay: 0.58s; }
+.gx-why-showcase.gx-why-animate.is-visible .gx-why-header-left {
+	opacity: 1;
+	transform: none;
+	transition-delay: 0.05s;
+}
+
+.gx-why-showcase.gx-why-animate.is-visible .gx-why-header-right {
+	opacity: 1;
+	transform: none;
+	transition-delay: 0.14s;
+}
+
+.gx-why-showcase.gx-why-animate.is-visible .gx-why-stage {
+	opacity: 1;
+	transform: none;
+	transition-delay: 0.16s;
+}
+
+.gx-why-showcase.gx-why-animate.is-visible .gx-why-thumbs {
+	opacity: 1;
+	transform: none;
+	transition-delay: 0.3s;
+}
+
+.gx-why-showcase.gx-why-animate.is-visible .gx-why-item:nth-child(1) {
+	opacity: 1;
+	transform: translateX(10px);
+	transition-delay: 0.18s;
+}
+
+.gx-why-showcase.gx-why-animate.is-visible .gx-why-item:nth-child(2) {
+	opacity: 1;
+	transform: none;
+	transition-delay: 0.26s;
+}
+
+.gx-why-showcase.gx-why-animate.is-visible .gx-why-item:nth-child(3) {
+	opacity: 1;
+	transform: none;
+	transition-delay: 0.34s;
+}
+
+.gx-why-showcase.gx-why-animate.is-visible .gx-why-item:nth-child(4) {
+	opacity: 1;
+	transform: none;
+	transition-delay: 0.42s;
+}
+
+.gx-why-showcase.gx-why-animate.is-visible .gx-why-item:nth-child(5) {
+	opacity: 1;
+	transform: none;
+	transition-delay: 0.5s;
+}
+
+.gx-why-showcase.gx-why-animate.is-visible .gx-why-item:nth-child(6) {
+	opacity: 1;
+	transform: none;
+	transition-delay: 0.58s;
+}
+
+.gx-why-showcase.gx-why-animate.is-entered .gx-why-item,
+.gx-why-item:hover,
+.gx-why-item.is-active {
+	transition-delay: 0s !important;
+	transition-duration: 0.35s !important;
+}
 
 /* Responsive: Tablet & Mobile */
 @media (max-width: 991.98px) {
@@ -1389,17 +1531,21 @@ body.gx-home .btn-primary:hover {
 		align-items: flex-start;
 		gap: 1rem;
 	}
+
 	.gx-why-header-right {
 		text-align: left;
 		max-width: 100%;
 	}
+
 	.gx-why-grid {
 		grid-template-columns: 1fr;
 		gap: 2rem;
 	}
+
 	.gx-why-visual {
 		position: static;
 	}
+
 	.gx-why-stage {
 		aspect-ratio: 16 / 10;
 	}
@@ -1409,11 +1555,13 @@ body.gx-home .btn-primary:hover {
 	.gx-why-thumbs {
 		grid-template-columns: repeat(3, minmax(0, 1fr));
 	}
+
 	.gx-why-item {
 		padding: 1.05rem 0.95rem;
 		grid-template-columns: 2.1rem minmax(0, 1fr) 1rem;
 		gap: 0.6rem;
 	}
+
 	.gx-why-caption-bar {
 		left: 0.75rem;
 		right: 0.75rem;
@@ -1468,28 +1616,56 @@ body.gx-home .btn-primary:hover {
 }
 
 /* ==========================================================================
-   Programme at a Glance — Solid #100C0D Dark Band
+   Programme at a Glance — Sand Background + Moving DNA Particles
    ========================================================================== */
 .gx-home .gx-home-agenda {
-	background-color: var(--gx-ink);
-	color: var(--gx-sand);
-	border-top: none;
+	position: relative;
+	overflow: hidden;
+	background-color: var(--gx-sand);
+	color: var(--gx-ink);
+	border-top: 1px solid var(--gx-border-sand);
+}
+
+.gx-home-main {
+	position: relative;
+}
+
+.gx-home-main>.forum-section>.container {
+	position: relative;
+	z-index: 2;
+}
+
+.gx-dna-particles {
+	position: sticky;
+	top: 0;
+	left: 0;
+	display: block;
+	width: 100%;
+	height: 100vh;
+	margin-bottom: -100vh;
+	pointer-events: none;
+	z-index: 1;
+}
+
+.gx-agenda-inner {
+	position: relative;
+	z-index: 1;
 }
 
 .gx-home .gx-home-agenda .gx-section-kicker {
-	color: var(--gx-copper);
+	color: var(--gx-copper-deep);
 }
 
 .gx-home .gx-home-agenda h2 {
-	color: var(--gx-white);
+	color: var(--gx-ink);
 }
 
 .gx-home .gx-home-agenda h2 em {
-	color: var(--gx-copper);
+	color: var(--gx-copper-deep);
 }
 
 .gx-home .gx-home-agenda .forum-prose {
-	color: #CFC6BA;
+	color: var(--gx-ink-muted);
 }
 
 .gx-home-days {
@@ -1510,16 +1686,19 @@ body.gx-home .btn-primary:hover {
 	display: flex;
 	flex-direction: column;
 	padding: 1.9rem 1.7rem;
-	border-radius: 10px;
-	background-color: var(--gx-ink-card);
-	border: 1px solid var(--gx-border-ink);
+	border-radius: 14px;
+	background-color: rgba(255, 255, 255, 0.88);
+	border: 1px solid #DCD3C6;
+	box-shadow: 0 12px 30px rgba(16, 12, 13, 0.05);
 	text-decoration: none;
-	transition: transform 0.25s var(--gx-ease), border-color 0.25s ease;
+	transition: transform 0.25s var(--gx-ease), border-color 0.25s ease,
+		box-shadow 0.25s ease;
 }
 
 .gx-home-day:hover {
 	transform: translateY(-4px);
 	border-color: var(--gx-copper);
+	box-shadow: 0 18px 38px rgba(16, 12, 13, 0.09);
 }
 
 .gx-home-day-meta {
@@ -1541,16 +1720,29 @@ body.gx-home .btn-primary:hover {
 .gx-home-day h3 {
 	font-size: 1.38rem;
 	font-weight: 800;
-	color: var(--gx-white);
+	color: var(--gx-ink);
 	margin-bottom: 0.65rem;
 	line-height: 1.25;
 }
 
 .gx-home-day p:last-child {
-	color: #CFC6BA;
+	color: var(--gx-ink-muted);
 	font-size: 0.88rem;
 	line-height: 1.6;
 	margin-bottom: 0;
+}
+
+.gx-home-agenda .btn-outline-light {
+	background-color: transparent;
+	border: 1px solid var(--gx-ink);
+	color: var(--gx-ink);
+}
+
+.gx-home-agenda .btn-outline-light:hover {
+	background-color: var(--gx-ink);
+	border-color: var(--gx-ink);
+	color: var(--gx-sand);
+	transform: translateY(-2px);
 }
 
 /* ==========================================================================
@@ -1577,11 +1769,12 @@ body.gx-home .btn-primary:hover {
 }
 
 .gx-home .forum-faq details {
+	overflow: hidden;
 	border-radius: 8px;
 	background-color: var(--gx-sand-card);
 	border: 1px solid var(--gx-border-sand);
 	padding: 1.1rem 1.35rem;
-	transition: border-color 0.2s ease, background-color 0.2s ease;
+	transition: border-color 0.25s ease, background-color 0.25s ease;
 }
 
 .gx-home .forum-faq details[open] {
@@ -1637,9 +1830,9 @@ body.gx-home .btn-primary:hover {
    Closing CTA Section — 2-Column Balanced Layout
    ========================================================================== */
 .gx-home .forum-closing {
-	background-color: var(--gx-ink);
-	color: var(--gx-sand);
-	border-top: none;
+	background-color: transparent;
+	color: var(--gx-ink);
+	border-top: 1px solid var(--gx-border-sand);
 }
 
 .gx-closing-grid {
@@ -1708,30 +1901,48 @@ body.gx-home .btn-primary:hover {
 }
 
 .gx-home .forum-closing .gx-section-kicker {
-	color: var(--gx-copper);
+	color: var(--gx-copper-deep);
 }
 
 .gx-home .forum-closing h2 {
-	color: var(--gx-white);
+	color: var(--gx-ink);
 	max-width: 22ch;
 }
 
 .gx-home .forum-closing h2 em {
-	color: var(--gx-copper);
+	color: var(--gx-copper-deep);
 }
 
 .gx-home .forum-closing .forum-prose {
-	color: #CFC6BA;
+	color: var(--gx-ink-muted);
 }
 
 /* ==========================================================================
    Solid Footer (#100C0D)
    ========================================================================== */
 body.gx-home .genex-footer {
+	position: relative;
+	overflow: hidden;
 	padding: 4rem 0 2rem;
 	background-color: var(--gx-ink);
 	border-top: 1px solid var(--gx-border-ink);
 	color: #B4ABA0;
+}
+
+body.gx-home .genex-footer>.container {
+	position: relative;
+	z-index: 2;
+}
+
+.gx-footer-dna {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	pointer-events: none;
+	z-index: 0;
+	-webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 10%, #000 90%, transparent 100%);
+	mask-image: linear-gradient(90deg, transparent 0%, #000 10%, #000 90%, transparent 100%);
 }
 
 body.gx-home .forum-footer-brand {
@@ -1835,32 +2046,97 @@ body.gx-home .footer-back-top:hover {
 }
 
 /* Staggered delays for cards, list items, days, FAQs & footer columns */
-.forum-list li.gx-reveal:nth-child(1) { transition-delay: 0.04s; }
-.forum-list li.gx-reveal:nth-child(2) { transition-delay: 0.09s; }
-.forum-list li.gx-reveal:nth-child(3) { transition-delay: 0.14s; }
-.forum-list li.gx-reveal:nth-child(4) { transition-delay: 0.19s; }
-.forum-list li.gx-reveal:nth-child(5) { transition-delay: 0.24s; }
-.forum-list li.gx-reveal:nth-child(6) { transition-delay: 0.29s; }
-.forum-list li.gx-reveal:nth-child(7) { transition-delay: 0.34s; }
-.forum-list li.gx-reveal:nth-child(8) { transition-delay: 0.39s; }
-.forum-list li.gx-reveal:nth-child(9) { transition-delay: 0.44s; }
-.forum-list li.gx-reveal:nth-child(10) { transition-delay: 0.49s; }
-.forum-list li.gx-reveal:nth-child(11) { transition-delay: 0.54s; }
+.forum-list li.gx-reveal:nth-child(1) {
+	transition-delay: 0.04s;
+}
 
-.gx-home-day.gx-reveal:nth-child(1) { transition-delay: 0.08s; }
-.gx-home-day.gx-reveal:nth-child(2) { transition-delay: 0.2s; }
-.gx-home-day.gx-reveal:nth-child(3) { transition-delay: 0.32s; }
+.forum-list li.gx-reveal:nth-child(2) {
+	transition-delay: 0.09s;
+}
 
-.forum-faq details.gx-reveal:nth-child(1) { transition-delay: 0.06s; }
-.forum-faq details.gx-reveal:nth-child(2) { transition-delay: 0.13s; }
-.forum-faq details.gx-reveal:nth-child(3) { transition-delay: 0.2s; }
-.forum-faq details.gx-reveal:nth-child(4) { transition-delay: 0.27s; }
-.forum-faq details.gx-reveal:nth-child(5) { transition-delay: 0.34s; }
-.forum-faq details.gx-reveal:nth-child(6) { transition-delay: 0.41s; }
+.forum-list li.gx-reveal:nth-child(3) {
+	transition-delay: 0.14s;
+}
 
-.genex-footer .row > div.gx-reveal:nth-child(1) { transition-delay: 0.05s; }
-.genex-footer .row > div.gx-reveal:nth-child(2) { transition-delay: 0.16s; }
-.genex-footer .row > div.gx-reveal:nth-child(3) { transition-delay: 0.27s; }
+.forum-list li.gx-reveal:nth-child(4) {
+	transition-delay: 0.19s;
+}
+
+.forum-list li.gx-reveal:nth-child(5) {
+	transition-delay: 0.24s;
+}
+
+.forum-list li.gx-reveal:nth-child(6) {
+	transition-delay: 0.29s;
+}
+
+.forum-list li.gx-reveal:nth-child(7) {
+	transition-delay: 0.34s;
+}
+
+.forum-list li.gx-reveal:nth-child(8) {
+	transition-delay: 0.39s;
+}
+
+.forum-list li.gx-reveal:nth-child(9) {
+	transition-delay: 0.44s;
+}
+
+.forum-list li.gx-reveal:nth-child(10) {
+	transition-delay: 0.49s;
+}
+
+.forum-list li.gx-reveal:nth-child(11) {
+	transition-delay: 0.54s;
+}
+
+.gx-home-day.gx-reveal:nth-child(1) {
+	transition-delay: 0.08s;
+}
+
+.gx-home-day.gx-reveal:nth-child(2) {
+	transition-delay: 0.2s;
+}
+
+.gx-home-day.gx-reveal:nth-child(3) {
+	transition-delay: 0.32s;
+}
+
+.forum-faq details.gx-reveal:nth-child(1) {
+	transition-delay: 0.06s;
+}
+
+.forum-faq details.gx-reveal:nth-child(2) {
+	transition-delay: 0.13s;
+}
+
+.forum-faq details.gx-reveal:nth-child(3) {
+	transition-delay: 0.2s;
+}
+
+.forum-faq details.gx-reveal:nth-child(4) {
+	transition-delay: 0.27s;
+}
+
+.forum-faq details.gx-reveal:nth-child(5) {
+	transition-delay: 0.34s;
+}
+
+.forum-faq details.gx-reveal:nth-child(6) {
+	transition-delay: 0.41s;
+}
+
+.genex-footer .row>div.gx-reveal:nth-child(1) {
+	transition-delay: 0.05s;
+}
+
+.genex-footer .row>div.gx-reveal:nth-child(2) {
+	transition-delay: 0.16s;
+}
+
+.genex-footer .row>div.gx-reveal:nth-child(3) {
+	transition-delay: 0.27s;
+}
 
 @media (prefers-reduced-motion: reduce) {
 	.gx-reveal {
@@ -1892,6 +2168,7 @@ body.gx-home .footer-back-top:hover {
 	.gx-char {
 		transition: none;
 	}
+
 	.gx-char.is-dodged {
 		transform: none;
 	}

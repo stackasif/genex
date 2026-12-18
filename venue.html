@@ -5,7 +5,7 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<meta name="description" content="GeneX &amp; CellX Global Innovation Forum 2027 — 20–22 September 2027 | Melbourne, Australia" />
 		<title>Venue &amp; Accommodation | GeneX &amp; CellX Global Innovation Forum 2027</title>
-		<link rel="shortcut icon" href="./assets/dna-favicon.png" type="image/x-icon" />
+		<link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
 
 		<link
 			href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
@@ -833,13 +833,18 @@
 			href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&display=swap"
 		/>
 		<script defer src="./assets/js/main.js"></script>
+			<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400..800&family=Playfair+Display:ital,wght@0,600;1,500;1,600;1,700&display=swap" />
+		<link rel="stylesheet" href="./assets/css/subpages.css" />
 	</head>
-<body id="top">
+<body id="top" class="gx-subpage">
+		<div class="gx-scroll-progress" aria-hidden="true"></div>
 <nav class="navbar navbar-expand-xxl sticky-top forum-navbar">
   <div class="container-fluid">
     <a class="navbar-brand d-flex align-items-center" href="index.html" aria-label="GeneX &amp; CellX Global Innovation Forum 2027">
-      <span class="brand-mark"><i class="fa-solid fa-dna" aria-hidden="true"></i></span>
-      <span>GeneX &amp; CellX<small class="d-block">GLOBAL INNOVATION FORUM 2027</small></span>
+      <span class="brand-mark"><svg viewBox="0 0 32 32" width="18" height="18" fill="none" aria-hidden="true"><path d="M9 6C9 12 23 12 23 16C23 20 9 20 9 26" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M23 6C23 12 9 12 9 16C9 20 23 20 23 26" stroke="#FFFFFF" stroke-opacity="0.88" stroke-width="2.4" stroke-linecap="round"/><line x1="12" y1="10" x2="20" y2="10" stroke="currentColor" stroke-opacity="0.75" stroke-width="1.6" stroke-linecap="round"/><line x1="12" y1="22" x2="20" y2="22" stroke="currentColor" stroke-opacity="0.75" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+      <span>GeneX &amp; CellX<small class="d-block">FORUM 2027</small></span>
     </a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
     <div class="collapse navbar-collapse" id="mainNav">
@@ -868,37 +873,68 @@
   </div>
 </nav>
 <header class="forum-page-hero about-hero">
-<div class="container">
-<h1>Plan Your Visit</h1>
-<div class="forum-prose">
-<p>Join us in Melbourne, Australia, for three days of scientific exchange and global collaboration.</p>
-</div>
-</div>
+  <img class="gx-hero-bg-img" src="assets/section-melbourne-visit.jpg" alt="" width="1344" height="756" />
+  <div class="gx-hero-bg-scrim" aria-hidden="true"></div>
+  <canvas class="gx-hero-particles" data-particle-style="rings" aria-hidden="true"></canvas>
+  <div class="container">
+    <span class="gx-sub-hero-eyebrow">Host City</span>
+    <h1>Plan Your <em>Visit</em></h1>
+    <div class="forum-prose">
+      <p>Join us in Melbourne, Australia, for three days of scientific exchange and global collaboration.</p>
+    </div>
+  </div>
 </header>
 <main>
-<section class="forum-section" id="venue-destination">
-  <div class="container">
+  <canvas class="gx-dna-particles" id="gxDnaParticles" aria-hidden="true"></canvas>
+  <section class="forum-section" id="venue-destination">
+    <div class="container">
+      <div class="gx-venue-hero-frame">
+        <img src="assets/section-melbourne-visit.jpg" alt="Melbourne riverside convention district at warm dusk" width="1344" height="756" loading="lazy" />
+      </div>
 
-    <div class="row gy-4 align-items-center">
-<div class="col-lg-7"><img class="forum-venue-image" src="assets/melbourne-docklands-blue-hour.png" alt="Melbourne, Australia" />
-</div>
-<div class="col-lg-5">
-<dl class="forum-event-details" id="venue-map">
-<dt>Event</dt>
-<dd>GeneX &amp; CellX Global Innovation Forum 2027</dd>
-<dt>Dates</dt>
-<dd>20–22 September 2027</dd>
-<dt>Location</dt>
-<dd>Melbourne, Australia</dd>
-<dt>Venue</dt>
-<dd>To be announced</dd>
-</dl>
-<div class="forum-actions"><a class="btn btn-primary" href="registration_form.html">Register Now</a>
-</div>
-</div>
-</div>
-  </div>
-</section>
+      <div class="gx-venue-dock" id="venue-map">
+        <div class="gx-venue-dock-item">
+          <span>Event</span>
+          <strong>GeneX &amp; CellX Forum 2027</strong>
+        </div>
+        <div class="gx-venue-dock-item">
+          <span>Dates</span>
+          <strong>20–22 September 2027</strong>
+        </div>
+        <div class="gx-venue-dock-item">
+          <span>Location</span>
+          <strong>Melbourne, Australia</strong>
+        </div>
+        <div class="gx-venue-dock-item">
+          <span>Venue</span>
+          <strong>To be announced</strong>
+        </div>
+      </div>
+
+      <div class="gx-venue-pillars">
+        <article class="gx-sub-card">
+          <span class="gx-sub-num">01</span>
+          <h3>Biotech Hub</h3>
+          <p class="mb-0">Melbourne anchors Australia's biomedical research corridor, uniting leading universities, hospitals, and translational institutes.</p>
+        </article>
+        <article class="gx-sub-card gx-sub-card--dark">
+          <span class="gx-sub-num">02</span>
+          <h3>Global Access</h3>
+          <p class="mb-0">Direct international air connections via Melbourne Airport with convenient rail and riverfront transit to the convention precinct.</p>
+        </article>
+        <article class="gx-sub-card">
+          <span class="gx-sub-num">03</span>
+          <h3>Hospitality &amp; Stays</h3>
+          <p class="mb-0">Curated delegate accommodation options and travel guidance will be shared following venue confirmation.</p>
+        </article>
+      </div>
+
+      <div class="d-flex flex-wrap gap-3 mt-4">
+        <a class="btn btn-primary" href="registration_form.html">Register Now</a>
+        <a class="btn btn-outline-light" href="contact.html">Travel &amp; Accommodation Enquiry</a>
+      </div>
+    </div>
+  </section>
 </main>
 <footer class="genex-footer" id="contact">
   <div class="container">
